@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "task_id": "independent-moment",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "independent-moment",
+    "question": "Can one selected pricing or assembly claim be checked by a genuinely independent exact implementation?",
+    "starting_points": [
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Reconstruct the rank ledger from original operations rather than trusting its aggregate.",
+      "Implement certified moment inequalities through a different exact enclosure method."
+    ],
+    "acceptance_gate": "Demonstrate independence, source binding, positive cases and semantic failure controls.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Record the selected certificate and complex_profile rather than taking a PR headline as input.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Recompute one small part of the ledger or one certified enclosure using an independent implementation.",
+    "bottleneck_link": "Independent pricing prevents unsupported frontier claims and can reveal genuine accounting slack.",
+    "allowed_variations": [
+      "Reconstruct either a source ledger or a numeric enclosure with a different method."
+    ],
+    "scope_change_triggers": [
+      "Importing the primary function and calling its output independent verification."
+    ],
+    "overlap_terms": [
+      "independent moment",
+      "rank histogram",
+      "exact enclosure"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Certify the pre-surcharge gap D/E - a for the selected assembly's cited PR589 nine-stage bit profile (m=64, W=28416), and recheck the charged moment signs at the published endpoint and the next 10^-24 grid point.",
+  "scope_change_reason": "The card asks for one selected pricing claim by an independent enclosure. The object is narrowed to the bit supplier named in the selected assembly. Complex endpoint signs and the complex linear gap already have independent certificates; this package does not import those verifiers or the primary moment engines.",
+  "bottleneck_link": "The brief's small-saving diagnostic is a < D/E before extra charges. On this non-binding bit supplier the certified gap is about 5.130e-6, the bad-residue root shift is less than one-thousandth of that gap, and D/E remains far below 1/99. The check does not change kappa.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after one certified gap bracket and the charged sign check. Do not search for a new bit word.",
+  "outcome": "completed",
+  "evidence": "PASS_SELECTED_BIT_LINEAR_GAP. 5130210833478/10^18 < D/E - a < 5130210833479/10^18 at a = 1733427039589844234749/10^24, with charged moment below one at a and above one at a+10^-24.",
+  "author": "Donated research session",
+  "ai_assistance": "Substantial AI assistance drafted the enclosure, the controls, and these notes. No coding-agent product is named. No independent human review is claimed.",
+  "open_questions": [
+    {
+      "question": "Can the convexity remainder sum n_r r (exp(a ln(m/r)) - 1 - a ln(m/r)), divided by m W, match this diagnostic gap to an absolute error below 10^-12?",
+      "why_it_matters": "The certified gap is about 5.130e-6 and the bad-residue root shift is much smaller. A match would mean the slack is only exp(x) > 1+x. A mismatch would be another accounting term.",
+      "first_step": "Enclose that sum at a = 1733427039589844234749/10^24 with the same factor-Mercator logarithms and Taylor exponentials, then compare it with D/E - a.",
+      "blocked_by": "This package stops after the gap and the charged signs, so the remainder sum was not evaluated. No missing source file blocks the calculation."
+    }
+  ]
+}
