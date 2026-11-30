@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "persistent-boundary",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "persistent-boundary",
+    "question": "Can a specified pair of consecutive calls eliminate a restoration that the next call reconstructs?",
+    "starting_points": [
+      "research/heterogeneous-owner-assembly/README.md",
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Write typed entry/exit contracts and a contracting multitype recurrence.",
+      "Derive a lower bound for the compulsory transitions of one proposed typed interface."
+    ],
+    "acceptance_gate": "Show actual eliminated work and legal composition; changing a scalar recurrence into a matrix is insufficient.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Find a concrete consecutive-call boundary in the selected review and list its entry/exit obligations.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Specify two call types and one operation actually removed by composition; derive the normalized recurrence.",
+    "bottleneck_link": "Eliminating compulsory boundary work can lower recursive cost beyond packing gains.",
+    "allowed_variations": [
+      "A two-type pilot or one explicit deferred restoration."
+    ],
+    "scope_change_triggers": [
+      "Rewriting the old scalar recurrence as a matrix without eliminating work."
+    ],
+    "overlap_terms": [
+      "persistent boundary",
+      "deferred restoration",
+      "multitype"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the selected T16 plan and the pinned nine-stage phase table, do the recorded entry/exit translations cancel across either event-adjacent local seam (stages 0-1 on pair 0, and stages 7-8 on pair 3)?",
+  "scope_change_reason": "The card asks whether composing two consecutive calls removes one restoration. The object is narrowed to the pinned stage-alignment masks at the only two event-adjacent local sweeps, together with the selected owner-window gap. No new operation is added to the connector alphabet, and the scalar recurrence is not rewritten as a matrix.",
+  "bottleneck_link": "A cancelled boundary translation would be eliminated interface work on the complex side, which is the binding primitive. The seam mask is nonzero, so this particular restoration is not removed and the paid bridge count is unchanged.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop once the mask law, both adjacent seams, and the owner-window gap are certified or a counterexample port appears. Do not search another alphabet.",
+  "outcome": "negative-result",
+  "evidence": "PASS_ADJACENT_STAGE_ALIGNMENT_SEAM. Entry/exit masks match q XOR c(q) and c(q) XOR ((q XOR c(q) XOR 1) << 8s). Both event-adjacent seam masks are nonzero on all 112 ports. Rebuilt windows exclude all 312 intervening occurrences from the waiting active pair, and none of the 69120 published roles is hosted there. Three failure controls reject a flipped exit bit, a zeroed entry, and an extra adjacent sweep. No kappa change. Cold replay was not run. Discussion writes are not available in this session, so no claim was posted and the write was not retried.",
+  "author": "Riquelme Pereira",
+  "ai_assistance": "Substantial AI assistance was used for the algebra, the checker, and the writeup.",
+  "open_questions": [
+    {
+      "question": "Which executable applies entry_X and entry_Y, and does the emitted local word already contain these 112 stage-1 entry masks?",
+      "why_it_matters": "The seam is nonzero as pinned data. It changes the paid prefix only if these masks are a separate charged translation rather than a label already inside the local call.",
+      "first_step": "Search an emitter or generated local program for the 112 stage-1 entry values, starting with port 0 entry 15.",
+      "blocked_by": "The pinned Python only copies or audits DATA-PHASES.json. No applicator is in the sources checked here."
+    },
+    {
+      "question": "Does the one-bit support overlap of stage-7 exit and stage-8 entry cancel under the emitter Pauli convention?",
+      "why_it_matters": "Equal X and Y integers leave a one-bit intersection. If that bit is the same involution applied twice, one bit of the stage-7/8 seam cancels up to phase; the remaining mask is still nonzero.",
+      "first_step": "Apply the port-0 stage-7 exit mask and the stage-8 entry mask to one basis vector in the emitter's operator order.",
+      "blocked_by": "The JSON fields do not fix operator order or phase. The convention is not in the pinned sources."
+    }
+  ]
+}
