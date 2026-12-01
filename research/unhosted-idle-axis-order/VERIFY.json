@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/community-k492-audit/pr622/replay/baseline558/complex-global/base/split-centres/CANONICAL-WORD.json.gz",
+    "research/community-k492-audit/pr622/replay/baseline558/complex-global/base/work/complex-nine-native/DATA-PHASES.json",
+    "research/complex-k492-owner-repair/vendor/multicold/vendor/pr558/vendor/pr552/complex-global/vendor535/inputs/ROUND20-PARENT-TEMPLATE.json.gz",
+    "research/complex-t16-rare-pattern-exchanges/data/OWNERS.json.gz",
+    "research/complex-t16-rare-pattern-exchanges/upstream1087.tar.gz",
+    "research/complex-t16-rare-pattern-exchanges/verify.py",
+    "research/gauge44-slots-t16/code/assemble.py",
+    "research/gauge44-slots-t16/code/audit_allcold.py",
+    "research/gauge44-slots-t16/code/invoice_allcold.py",
+    "research/gauge44-slots-t16/t16/indep16.py",
+    "research/gauge44-slots-t16/verify_t16.py"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Recompute hosted charts, the sigma stream and X2 on the selected owner map; accept the child-10 ports 0-20 terminal transposition; reject chart-invariance for the same transposition on hosted child 8 port 0; show the port-0 byte edit changes the pinned DATA-PHASES hash and no other axis list; confirm the selected driver does not compare the idle-frame export."
+    }
+  ]
+}

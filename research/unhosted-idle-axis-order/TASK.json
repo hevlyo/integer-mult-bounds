@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "supplier-boundary-audit",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "supplier-boundary-audit",
+    "question": "Does one selected supplier obligation follow from its actual source-bound checks?",
+    "starting_points": [
+      "certificates/selected-result.json",
+      "research/owner-boundary-audit/README.md"
+    ],
+    "methods": [
+      "Trace one hypothesis through the source, checker and complete caller.",
+      "Construct one semantically invalid but superficially well-formed fixture and test rejection."
+    ],
+    "acceptance_gate": "Pin the current sources and one obligation; the historical owner audit is an example, not evidence of a current bug.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/owner-boundary-audit/verify.py"
+      ],
+      "expected": "PASS_PR626_NEXT_TOUCH_BOUNDARY_AUDIT",
+      "inspect": "Identify why the timing-only omission passes but the full production controller still rejects it.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Choose one current supplier obligation and trace whether its acceptance depends on an independent check.",
+    "bottleneck_link": "Closing a current acceptance gap or proof obligation strengthens reliability even without changing kappa.",
+    "allowed_variations": [
+      "Audit one named current condition using a new semantic counterexample."
+    ],
+    "scope_change_triggers": [
+      "Reporting the historical timing-only diagnostic as a new current acceptance bug."
+    ],
+    "overlap_terms": [
+      "owner boundary",
+      "bridge omission",
+      "hosting"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the selected PR1094 owner map, does the ordered pending basis of child 10 on ports 0 through 20 follow from the hosted-chart formula and the X2 axis-set check, or only from the DATA-PHASES byte pin?",
+  "scope_change_reason": "The card allows one named current condition and a new semantic counterexample. The condition is the ordered orthogonal basis of the 21 completely unhosted rank-48 ports of child 10. The historical PR626 bridge omission was run only as the card's positive control and is not treated as a current acceptance bug.",
+  "bottleneck_link": "The complex supplier binds the selected kappa. An ordered idle basis that the chart and set checks do not see is still part of the hosted-call contract; knowing which check binds it keeps later interface edits from dropping the order silently. No kappa change is claimed.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after one transposition witness on the unhosted child-10 block, the hosted child-8 control, the X2 recount, and the source-pin comparison. Do not rebuild the cold replay.",
+  "outcome": "completed",
+  "evidence": "PASS_UNHOSTED_IDLE_AXIS_ORDER. Transposing axes 2^47 and 2^48 on child 10, ports 0-20, preserves the recomputed sigma stream e9d95a4a108476a0971d19c8815e1cb747e3b28214b44c92500fdd9647f9bf6d, the 10002 charts, and all 2016 X2 checks. The port-0 byte edit changes the phase pin to 8d8ca4e1e82d03a516445e19476a5d3d5f7746c8218db2d272336fe86baa665f. The same edit on hosted child 8, port 0, changes 3 role charts.",
+  "author": "AI-assisted research session",
+  "ai_assistance": "Substantial AI assistance was used to prepare this package, the verifier, and the checks. No product brand is named. This is not an independent human review.",
+  "open_questions": [
+    {
+      "question": "Does a priced call read the ordered basis of replica 0, child 10, port 0, family 784, or does that basis stay inside the phase file?",
+      "why_it_matters": "If a later consumer reads the order, the chart and X2 checks leave a real interface hole that only the phase-file pin covers. If nothing reads it, the pin is stronger than the priced contract and a future editor can ask whether the 336 idle rows need ordered axes at all.",
+      "first_step": "From one emitted idle-remainder record for that family, follow orthogonal_axes through the selected schedule and name any scalar or recursive consumer, or record that the list is stored and unread.",
+      "blocked_by": "The emitted template is produced by make frontier1094-verify, which this package does not run. The checkout has no ACTUAL-SIGMAS or IDLE-REMAINDER-FRAMES artifact for the selected head."
+    }
+  ]
+}
