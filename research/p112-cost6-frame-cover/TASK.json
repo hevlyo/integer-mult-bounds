@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "complex-masked-decoder",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "complex-masked-decoder",
+    "question": "Can one specified masked or overcomplete decoder improve the complete moment budget?",
+    "starting_points": [
+      "research/complex-decoder-field-extension-seed44/README.md",
+      "research/complex-frame-pair-decoders/README.md"
+    ],
+    "methods": [
+      "Synthesize a decoder with exact coefficients and fully priced helper endpoints.",
+      "Bound the best possible budget for a fixed support alphabet before synthesis."
+    ],
+    "acceptance_gate": "Change an assumption of the eight-term all-pairs bound and count all copied information, frames and restoration.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/complex-decoder-field-extension-seed44/verify.py"
+      ],
+      "expected": "PASS_COMPLEX_DECODER_FIELD_EXTENSION_S44",
+      "inspect": "Locate the excluded classes: masked identities, at least nine terms, and deeper punctures.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Choose one finite support alphabet and test exact decoding constraints before building a whole network.",
+    "bottleneck_link": "A cheaper fully realized decoder could increase deficit or lower recursive cost on the binding complex side.",
+    "allowed_variations": [
+      "Select a specific masked or overcomplete family with exact labels and supports."
+    ],
+    "scope_change_triggers": [
+      "Repeating the exact eight-term all-pairs search inside its proved scope."
+    ],
+    "overlap_terms": [
+      "masked decoder",
+      "overcomplete",
+      "eight-term"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the masked P112 E-graph, what frame-substitution copy-cost bound holds for every one-sided deletion that leaves a rank-7 C/N root-star atom at pairing rank exactly 6?",
+  "scope_change_reason": "The eight-term all-pairs search is closed, and exact C/N supports already cost at least 64. This keeps the masked-decoder question and narrows it to the further one-sided trims whose frame coverage was left open after the 20-line deletion threshold.",
+  "bottleneck_link": "The complex supplier is binding. A rank-6 masked star term would lower the copied-information floor only if its frames and restoration still beat 64 after the full invoice. The one-sided frame relaxation prices that family at 54 before those charges, so it does not by itself move kappa.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the complete one-sided codeword census, the published witness controls and the exact bound 54. Do not synthesize coefficients or price restoration once the relaxation is below 64 but unrealized.",
+  "outcome": "completed",
+  "evidence": "PASS_P112_COST6_FRAME_COVER atoms=7616 codewords=967232 rank6=967232 max_hits=1120 attained=21504 bound=54 ratio=6/1120. Witness tags 47,65: 20-line cut rank 6 with 1030 frames; four-line frame cut rank 7 with 1077 frames.",
+  "author": "hevlyo",
+  "ai_assistance": "Substantial AI assistance was used to choose the trimmed-star family, implement the census, check the witness and draft the note. The package states that assistance without naming a coding-agent product.",
+  "open_questions": [
+    {
+      "question": "Can a two-sided trim of one of these rank-7 atoms drop the pairing rank to 6 while meeting more than 1120 frames?",
+      "why_it_matters": "The one-sided bound is 54, ten below the exact-support floor 64. A split cut need not contain a one-sided codeword, so it might loosen or preserve that floor.",
+      "first_step": "On the 896 atoms whose one-sided trims attain 1120 frames, search simultaneous deletions of both supports and record the maximum frames kept at rank 6.",
+      "blocked_by": "The deletion-cardinality lemma identifies how many lines must be removed, not which frames a split cut keeps."
+    },
+    {
+      "question": "Do the 21504 attaining rank-6 supports admit coefficients for the masked even identity at total cost below 64?",
+      "why_it_matters": "The constant 54 is a covering relaxation. Only an exact identity, with restoration and the recursive invoice, could change the complex budget.",
+      "first_step": "Fix tags 5 and 0 and one weight-22 cut that keeps 1120 frames, and test the 8 by 8 frame equations on the frames that cut still meets.",
+      "blocked_by": "No coefficient solution is known, and a positive solution would still owe restoration, hosting and the full recursive invoice."
+    }
+  ]
+}
