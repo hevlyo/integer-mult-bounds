@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Determinant identity, excluded residue classes, five rank-one witnesses, rho table, 65536-mask floor and 64 minimizers, 120 idempotents, direct eight-call product, dropped-call and class-zero mutations, zero and single-role floors, fictional class witness."
+    }
+  ]
+}
