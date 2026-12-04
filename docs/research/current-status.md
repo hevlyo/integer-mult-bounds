@@ -48,7 +48,7 @@ Selected conditional κ: **0.001661957774647029**, PR890 on PR869/870 and
 Hao Yan's PR858 T16 mechanism, with PR589 on PR555.
 [Review](community-frontier890-review.md) ·
 [Integration/publication/CI receipt](community-frontier890-integration.json) ·
-[Selected record](../../certificates/selected-result.json) · [PR ledger](pr-ledger.md).
+[Checkpoint record](../../certificates/checkpoints/frontier890.json) · [PR ledger](pr-ledger.md).
 Cold replay: `make frontier890-verify`.
 
 The frozen eighteen-PR round includes frontier constructions, complete-receipt
@@ -69,7 +69,7 @@ remains open; their finite boundary checks are not a new selected witness.
 Selected conditional κ: **0.001661634653669567**, #799 with #589 on #555.
 See the [review](community-frontier799-review.md),
 [integration receipt](community-frontier799-integration.json),
-[selected record](../../certificates/selected-result.json) and [PR ledger](pr-ledger.md).
+[checkpoint record](../../certificates/checkpoints/frontier799.json) and [PR ledger](pr-ledger.md).
 Public cold replay: `make frontier799-verify`.
 
 The explicit X4 construction passes native scalar/frame/phase checks, physical
@@ -92,7 +92,7 @@ the historical selected-record closure without changing the current selection.
 
 Selected conditional κ: **0.001635527380375392**, #626 on #622/#623 with #543.
 See the [review](community-k492-review.md), [integration receipt](community-k492-integration.json),
-[selected record](../../certificates/selected-result.json) and [PR ledger](pr-ledger.md).
+[checkpoint record](../../certificates/checkpoints/k492626.json) and [PR ledger](pr-ledger.md).
 Public cold replay: `make frontier626-verify`.
 
 The previously queued #626 Linux run completed successfully on 2026-10-13.
@@ -112,7 +112,7 @@ Local replay and remote Linux CI statuses are recorded separately.
 The selected conditional saving is **κ=0.001635183729255778**, #617 with #543,
 building on #601/#604/#615. See the [review](community-cold617-review.md),
 [integration receipt](community-cold617-integration.json),
-[selected record](../../certificates/selected-result.json) and [PR ledger](pr-ledger.md).
+[checkpoint record](../../certificates/checkpoints/cold617.json) and [PR ledger](pr-ledger.md).
 The public replay is `make frontier617-verify`.
 
 The frozen round covers #600–#617. Parallel allocations, replay reports,
@@ -127,8 +127,9 @@ The selected conditional saving is **κ=0.0016127213726553**, Jeremy Kothe's
 #596 on #591/#592 with eumemic's #543 bit supplier. See the
 [review](community-hyperplane599-review.md),
 [integration receipt](community-hyperplane599-integration.json),
-[selected record](../../certificates/selected-result.json) and
+[checkpoint record](../../certificates/checkpoints/hyperplane596.json) and
 [PR ledger](pr-ledger.md). The public replay is `make frontier596-verify`.
+That stated κ is the frozen #596 checkpoint.
 
 #593/#599 add scoped Lean proofs; #589 adds bit headroom; #595/#598 add research.
 #594's independent replay contribution is incorporated, while its older branch
@@ -145,7 +146,7 @@ The selected reviewed conditional witness is
 Jeremy Kothe's #588 with eumemic's #543 bit supplier. The preceding
 [#535/#510 checkpoint](../../certificates/checkpoints/post-center535.json) is preserved.
 
-See the [selected record](../../certificates/selected-result.json),
+See the [checkpoint record](../../certificates/checkpoints/family588.json),
 [review and assumptions](community-family588-review.md),
 [execution receipts](community-family588-integration.json), and
 [per-PR dispositions](../../research/community-family588-audit/DISPOSITIONS.json).
