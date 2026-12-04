@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "certificates/checkpoints/cold617.json",
+    "certificates/checkpoints/family588.json",
+    "certificates/checkpoints/frontier741.json",
+    "certificates/checkpoints/frontier799.json",
+    "certificates/checkpoints/frontier890.json",
+    "certificates/checkpoints/hyperplane596.json",
+    "certificates/checkpoints/k492626.json",
+    "certificates/checkpoints/post-center535.json",
+    "certificates/selected-result.json",
+    "docs/research/current-status.md"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 60,
+      "checks": "The live status block states the selected decimal and links the selected record. Each of the six superseded blocks states its pinned checkpoint decimal, links that file once as its checkpoint record, and does not link selected-result.json. Copies that restore the live link, swap the #890 target for frontier799, or set the frontier890 decimal to 0.5 are rejected."
+    }
+  ]
+}
