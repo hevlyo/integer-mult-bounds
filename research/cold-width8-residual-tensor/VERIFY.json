@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/hyperplane-end-lean/HyperplaneEnd/Clifford.lean",
+    "research/hyperplane-end-lean/HyperplaneEnd/Exact.lean",
+    "research/hyperplane-end-lean/HyperplaneEnd/Multi.lean",
+    "research/hyperplane-end-lean/PROOF.md"
+  ],
+  "commands": [
+    {
+      "argv": ["{python}", "-B", "{package}/verify.py"],
+      "timeout_seconds": 120,
+      "checks": "Width-8 residual tensor identity on all 512 basis columns, width-7 split control, one-gate hand values, and rejection of a sign flip and a qubit-8 gate."
+    }
+  ]
+}
