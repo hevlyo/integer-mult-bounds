@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "formal-interface-lemma",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "formal-interface-lemma",
+    "question": "Can one small, precisely scoped interface lemma be formalized with its actual hypotheses?",
+    "starting_points": [
+      "certificates/selected-result.json",
+      "research/hyperplane-end-lean/PROOF.md"
+    ],
+    "methods": [
+      "Formalize a missing boundary lemma identified by the selected review.",
+      "Audit a formal theorem-to-certificate binding independently."
+    ],
+    "acceptance_gate": "State the exact formalized proposition and remaining assumptions; avoid duplicate arithmetic formalizations already present.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Read the exact hypotheses in the hyperplane-end proof and distinguish Lean theorems from finite supplier assumptions.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "State one missing boundary lemma in full before starting a proof-assistant build.",
+    "bottleneck_link": "A missing interface proof can reduce the conditional gap even if it does not change kappa.",
+    "allowed_variations": [
+      "Narrow to one formal lemma or one theorem-to-certificate binding."
+    ],
+    "scope_change_triggers": [
+      "Formalizing already-covered arithmetic and claiming the full multiplication theorem."
+    ],
+    "overlap_terms": [
+      "hyperplane end",
+      "formal interface",
+      "Lean binding"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On C^512, the eight positive C gates fourierC(8) equal C8 tensor id under the split C^256 tensor C^2 (qubits 0-7 and spectator qubit 8). Exact.rTensor_C7 states the analogous identity only for seven gates and the split C^128 tensor C^4.",
+  "scope_change_reason": "The card allows one interface lemma. This narrows to the width-8 residual used by cold_hyperplane_width. The check is exact rational arithmetic from the Clifford C-gate formula. It is not a Lean build, not hypothesis (N) for a cold frame, and not a kappa claim.",
+  "bottleneck_link": "A cold hyperplane end has residual width 8 and one spectator. exact_cold rewrites (N) as a monomial factorization T_U = L (C tensor id) R once T_bottom is the identity. The shipped Lean tensor theorem covers C7 tensor id, not this width-8 factor. The identity does not change either supplier histogram.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the width-8 identity, the width-7 control, and the two rejected mutants. Do not start a Lean build or a search of all 511 cold hyperplanes.",
+  "outcome": "completed",
+  "evidence": "PASS_COLD_WIDTH8_RESIDUAL_TENSOR. All 512 columns match. Seven gates still factor on the 128|4 split and leave addresses >= 128 empty on e_0; eight gates put positive squared mass there. A sign-flipped eighth gate and an extra qubit-8 gate are rejected.",
+  "author": "Riquelme Soares",
+  "ai_assistance": "Substantial AI assistance was used to read the sources, write the checker, and record the result. No coding-agent product is named. No independent human review is claimed. One discussion comment on 1166 returned FORBIDDEN and was not retried.",
+  "open_questions": [
+    {
+      "question": "For one explicit rank-8 frame U whose basis extension is the coordinate subspace of qubits 0-7, does canonical_frame(9, U) equal K^{-1} (C8 tensor id) K on all 512 basis vectors, including global phase?",
+      "why_it_matters": "exact_cold gives (N) for a cold helper only after that factorization. PROOF.md records a local check of all 511 hyperplanes whose script is not in the package.",
+      "first_step": "Port canon from Exact.lean for that one coordinate hyperplane and compare both circuits on the 512 basis vectors by the same rational C-gate arithmetic.",
+      "blocked_by": "The quadratic form and basis extension are a second port. This package's tensor identity does not choose K, and the unshipped clifford_exact script is not an input."
+    }
+  ]
+}
