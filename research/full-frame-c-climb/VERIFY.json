@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/e8-bit-p111-tuned/code/xcheck_p.py",
+    "research/e8-bit-r420/README.md"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Pinned climb predicate and proof sentences; Q^8 basis census; equal-rank obstruction; incomparable climb; duplicate zero frame; H1-H5 word that misses t-perp; frame-0 closing climb; one-gate integer shear; rejecting controls."
+    }
+  ]
+}
