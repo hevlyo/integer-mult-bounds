@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "uniform-transfer-audit",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "uniform-transfer-audit",
+    "question": "Can one exact all-size/compiler, precision, hosting or restoration implication be proved or falsified?",
+    "starting_points": [
+      "certificates/selected-result.json",
+      "docs/audit.md"
+    ],
+    "methods": [
+      "Prove one missing implication with explicit quantified hypotheses.",
+      "Find an exact counterexample at the claimed interface boundary."
+    ],
+    "acceptance_gate": "Identify the proposition and what would change downstream; do not equate a finite replay with a universal proof.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Read the selected review scope and choose one exact all-size or precision implication.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Write its quantified inputs and conclusion; find a missing hypothesis or construct a minimal exact adversarial instance.",
+    "bottleneck_link": "Finite supplier improvements are useful only under the retained transfer obligations.",
+    "allowed_variations": [
+      "Choose one tape, precision, hosting or restoration lemma."
+    ],
+    "scope_change_triggers": [
+      "Replacing a quantified obligation with another finite smoke test."
+    ],
+    "overlap_terms": [
+      "uniform transfer",
+      "all-size",
+      "precision"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Which sentences in the frame paragraph of the pinned interleaved scalar-interface proof follow from the checker's climb predicate? Ambient rank plus a unique full frame make every cleanup climb legal. H1-H5 do not put targets on t-perp. One integer addition, replayed literally, does not restore.",
+  "scope_change_reason": "The card allows one restoration lemma. The object is the frame paragraph of the pinned PR #543 proof, complementary to the earlier cleanup-inverse audit of the same lemma. It is not another finite supplier replay.",
+  "bottleneck_link": "Cleanup at the full frame is part of the retained bit-interface obligation. That climb is legal for every word passing the checker header, so it is not a per-word gap. The target t-perp schedule is a separate obligation that H1-H5 do not discharge. No histogram or kappa changes.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after this frame paragraph and the one-gate integer comparison. Do not replay the selected word or search a new decoder.",
+  "outcome": "completed",
+  "evidence": "PASS_FULL_FRAME_C_CLIMB. Rank-nullity for the pinned nullspace test; 255 climbs on the Q^8 basis; five ambient frames in Q^3 whose equal-rank climbs fail; a frame-legal H1-H5 word with J = I whose targets cannot finish on t-perp; a frame-0 closing climb the checker accepts without a B move; one-gate integer doubling.",
+  "author": "AI-assisted research draft",
+  "ai_assistance": "Substantial AI assistance drafted the proof, the independent checker, and these notes. This is not independent human review.",
+  "open_questions": [
+    {
+      "question": "On the shipped 111-port word, which B gates place each target on its live t-perp, and which targets arrive only by the checker's closing climb?",
+      "why_it_matters": "H1-H5 do not force the t-perp schedule. The selected supplier still has to discharge it on its own word, and the checker's final climb is weaker than the proof's phrase 'in B'.",
+      "first_step": "Run the pinned xcheck_p.py replay on the shipped word and compare each target's frame id before the closing climb with the label hyperplane computed there.",
+      "blocked_by": "This package does not load that word. The selected cold replay was not run."
+    },
+    {
+      "question": "Which opcodes in the selected compiler are integer or Gaussian additions whose recorded cleanup gate is a second addition rather than a subtraction?",
+      "why_it_matters": "The one-gate witness shows that H4's literal reverse restores the F2 shear and doubles the integer shear. A compiler that emits the integer gate would not inherit the F2 inverse.",
+      "first_step": "Take one phase-B source write from the shipped word, interpret it with the compiler's actual addition, and apply the paired cleanup gate.",
+      "blocked_by": "The shipped word and the compiler opcode semantics were not loaded. The one-gate model does not identify those opcodes."
+    }
+  ]
+}
