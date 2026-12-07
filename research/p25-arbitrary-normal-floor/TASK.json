@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "complex-masked-decoder",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "complex-masked-decoder",
+    "question": "Can one specified masked or overcomplete decoder improve the complete moment budget?",
+    "starting_points": [
+      "research/complex-decoder-field-extension-seed44/README.md",
+      "research/complex-frame-pair-decoders/README.md"
+    ],
+    "methods": [
+      "Synthesize a decoder with exact coefficients and fully priced helper endpoints.",
+      "Bound the best possible budget for a fixed support alphabet before synthesis."
+    ],
+    "acceptance_gate": "Change an assumption of the eight-term all-pairs bound and count all copied information, frames and restoration.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/complex-decoder-field-extension-seed44/verify.py"
+      ],
+      "expected": "PASS_COMPLEX_DECODER_FIELD_EXTENSION_S44",
+      "inspect": "Locate the excluded classes: masked identities, at least nine terms, and deeper punctures.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Choose one finite support alphabet and test exact decoding constraints before building a whole network.",
+    "bottleneck_link": "A cheaper fully realized decoder could increase deficit or lower recursive cost on the binding complex side.",
+    "allowed_variations": [
+      "Select a specific masked or overcomplete family with exact labels and supports."
+    ],
+    "scope_change_triggers": [
+      "Repeating the exact eight-term all-pairs search inside its proved scope."
+    ],
+    "overlap_terms": [
+      "masked decoder",
+      "overcomplete",
+      "eight-term"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "At every 25-line puncture of the 120 E8 root lines, every exact eight-term all-pairs decoder with arbitrary real normals has label-pairing copy cost at least 56, and 56 is attained. This is the first puncture size excluded by the p<=24 theorem, and it answers the non-root question left open by the root-normal inequality of cost 54.",
+  "scope_change_reason": "The card asks for a masked or overcomplete family, or another change to an assumption of the eight-term all-pairs bound. The proved eight-term scope stops at 24 punctures. This note stays inside exact eight-term all-pairs decoders and changes only that size hypothesis, to p=25, including non-root normals. It does not repeat the p<=24 search.",
+  "bottleneck_link": "The complex supplier is binding. A cheaper fully realized decoder would have to lower the copy sum or raise the port-adjusted deficit. At 95 live lines the copy sum stays at least 56, so the P1 weight 8v-9*cst is at most 256, below the incumbent 320.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the p=25 exact eight-term statement, its attaining witness, and the optimistic copy-deficit comparison. Do not search masked identities, nine-term decoders, or punctures larger than 25 in this session.",
+  "outcome": "negative-result",
+  "evidence": "python3 -B research/p25-arbitrary-normal-floor/verify.py prints PASS_P25_ARBITRARY_NORMAL_FLOOR punctures=63 root_orbit=120 self_rank=6 complement_branch>=67 attained=56 deficit_weight=256 controls=3 no_new_kappa. The same command passes under python3 -O -B.",
+  "author": "AI-assisted research session",
+  "ai_assistance": "Substantial AI assistance was used for the proof, the checker, and the notes. No coding-agent product is named.",
+  "open_questions": [
+    {
+      "question": "Can an exact eight-term decoder on some puncture of size 26 through 42, including one minimum D7 violator, force a legal term of cost at most 6 whose complement does not repay it?",
+      "why_it_matters": "The p=25 repayment uses a single span-7 root and an orthogonal hyperplane that still costs at least 7+6*9. A larger violator can contain a frame, so the cost can fall below the floor that blocks a better P1 weight.",
+      "first_step": "Compute the self-pairing rank of one D7 normal after removing its minimum 42-line violator, and the minimum pair rank of two normals in its orthogonal.",
+      "blocked_by": "The complement is a smaller flat. The D7 orbit has 1080 directions rather than 63 masks, and a frame inside the violator may drop a term below 7."
+    },
+    {
+      "question": "Do masked identities or nine or more terms at this same 25-line size beat copy cost 56?",
+      "why_it_matters": "PR #2237 left masked and overcomplete decoders open. A cheaper bill in that class could still raise the complex deficit that this eight-term floor does not.",
+      "first_step": "Fix one 25-line support and one masked identity with odd entries free and even entries exact, then compute its complete support-rank vector before building a network.",
+      "blocked_by": "No source-aligned frame, hosting, precision, or restoration invoice for that family is identified."
+    }
+  ]
+}
