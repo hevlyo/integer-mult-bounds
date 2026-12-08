@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [],
+  "commands": [
+    {
+      "argv": ["{python}", "-B", "{package}/verify.py"],
+      "timeout_seconds": 120,
+      "checks": "Three-source length-4 obstruction, length-6 dirty positive replay, independent 945-pairing difference histogram, even-subset surcharge census, canonical 74-call dirty replay, and a three-read failure control."
+    }
+  ]
+}

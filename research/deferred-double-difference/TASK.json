@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "connector-alphabet-change",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "connector-alphabet-change",
+    "question": "Does one explicit extension of the connector alphabet offer a favorable completed budget?",
+    "starting_points": [
+      "research/universal-connector-boundary/README.md",
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Construct and charge a legal extra operation on a minimal instance.",
+      "Prove a target-specific bound after adding one specified operation family."
+    ],
+    "acceptance_gate": "State which fixed-alphabet premise changes and charge its implementation; do not declare it free.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/universal-connector-boundary/verify.py"
+      ],
+      "expected": "PASS_UNIVERSAL_CONNECTOR_BOUNDARY",
+      "inspect": "Reproduce the 945-pairing control, then read Exact interface to list the allowed calls.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Add exactly one legally priced operation and test a tiny dirty-input instance before enumerating larger cases.",
+    "bottleneck_link": "A new legal connector operation could change recursive interface cost; a larger census in the same alphabet is a separate side result.",
+    "allowed_variations": [
+      "Choose one additional operation and a small source count for its first counterexample."
+    ],
+    "scope_change_triggers": [
+      "Keeping the alphabet and only increasing the source count; record this as a changed assignment."
+    ],
+    "overlap_terms": [
+      "universal connector",
+      "source-toggle",
+      "connector alphabet"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Charge a double-difference readout as four complete A calls on the singleton dirty connector. On three sources, test whether length-4 restored words can cover all seven nonzero masks. On five sources, census all 945 ten-toggle pairings and price the all-31-mask batch in unit calls.",
+  "scope_change_reason": "The added operation is a readout, not a new source step. The paired-readout premise (each active A_i occurs twice) is the fixed-alphabet rule that changes. Source count stays at the predecessor's three-source falsifier and five-source batch; it is not increased.",
+  "bottleneck_link": "A cheaper legal connector boundary could lower recursive interface cost. This extension's fully charged unit budget ties the frozen 74-query optimum, so it does not change the paid supplier profile or kappa.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the three-source exhaustive check and the complete 945-word five-source surcharge. Do not search DUO words, raw-row snapshot prices, or a second connector in this session.",
+  "outcome": "negative-result",
+  "evidence": "PASS_DEFERRED_DOUBLE_DIFFERENCE: length-4 three-source covers 0 of 21 restored words; 945 five-source pairings; minimum extra A calls 2, attained by 22 words; unit queries 74. Non-difference masks are 8177 of size 4 and 42 of size 6. Dirty length-1 replay accepts the canonical schedule and rejects a three-read mutation.",
+  "author": "Riquelme Soares (@hevlyo)",
+  "ai_assistance": "Substantial AI assistance drafted the census, the verifier, and these notes. No independent human review is claimed.",
+  "open_questions": [
+    {
+      "question": "Can one dirty snapshot row, charged as raw length-L row XORs rather than four A leaves, emit the size-4 mask with one A leaf and undercut 74o+74p?",
+      "why_it_matters": "The unit-call tie can hide a leaf saving when a matrix application is heavier than a row XOR. A uniform saving would be a favorable completed budget for this same readout.",
+      "first_step": "Fix the predecessor per-leaf macro counts, charge the snapshot reads, writes, restoration and head travel, and compare the total with the twelve-toggle repair and the published DUO price.",
+      "blocked_by": "A raw row XOR is not an operator in the frozen certificate. The obvious four-XOR implementation increases target reads, so no saving is uniform over every positive macro price."
+    }
+  ]
+}
