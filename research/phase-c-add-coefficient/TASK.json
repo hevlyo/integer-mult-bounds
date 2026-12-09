@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "uniform-transfer-audit",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "uniform-transfer-audit",
+    "question": "Can one exact all-size/compiler, precision, hosting or restoration implication be proved or falsified?",
+    "starting_points": [
+      "certificates/selected-result.json",
+      "docs/audit.md"
+    ],
+    "methods": [
+      "Prove one missing implication with explicit quantified hypotheses.",
+      "Find an exact counterexample at the claimed interface boundary."
+    ],
+    "acceptance_gate": "Identify the proposition and what would change downstream; do not equate a finite replay with a universal proof.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Read the selected review scope and choose one exact all-size or precision implication.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Write its quantified inputs and conclusion; find a missing hypothesis or construct a minimal exact adversarial instance.",
+    "bottleneck_link": "Finite supplier improvements are useful only under the retained transfer obligations.",
+    "allowed_variations": [
+      "Choose one tape, precision, hosting or restoration lemma."
+    ],
+    "scope_change_triggers": [
+      "Replacing a quantified obligation with another finite smoke test."
+    ],
+    "overlap_terms": [
+      "uniform transfer",
+      "all-size",
+      "precision"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Is the recorded cleanup of one phase-B source write a second addition of coefficient +1, or a subtraction? The pinned bit exporter writes +1. Signed integer replay doubles. Odd-coefficient XOR restores. The reverse local cover negates coefficients on a backward walk and is a different map.",
+  "scope_change_reason": "The card allows one restoration lemma. The object is the coefficient stored for phase C of one phase-B source write, at the exporter/consumer boundary. It is not another finite supplier replay.",
+  "bottleneck_link": "The retained bit interface restores sources by a literal reverse. That reverse is an F2 involution in the consumer and a second +1 in the record file. An integer reading of the stored coefficient does not inherit the F2 inverse. No histogram or kappa changes.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after this record coefficient, the XOR and negation controls, and the eight-bank sign split. Do not load the shipped word or run the selected cold replay.",
+  "outcome": "completed",
+  "evidence": "PASS_PHASE_C_ADD_COEFFICIENT. Exporter records (1,0,4,1,1,4) and (1,0,4,1,3,5). Integer image 2, F2 image 0, negated phase C image 0, even phase C F2 image 1, norm trace 2 then 3. Reverse-orientation coefficients -1,-1 undo image 2 and send 0 to -2. Published bank signs restore K=1 and K=2; reverse local +1 leaves [[3,2],[-2,-1]] at K=1.",
+  "author": "AI-assisted research draft",
+  "ai_assistance": "Substantial AI assistance drafted the argument, the checker, and these notes. This is not independent human review.",
+  "open_questions": [
+    {
+      "question": "Does a 249-records.bin emitted from the shipped 111-port word contain any ADD whose coefficient is not +1?",
+      "why_it_matters": "The doubling witness is about the bytes a consumer reads. The exporter writes +1, but a later editor could change the production bin.",
+      "first_step": "Unpack that bin and count the distinct ADD coefficients in phases 4 and 5.",
+      "blocked_by": "This package does not load the shipped word or a production record file."
+    },
+    {
+      "question": "Which complex or Gaussian record emitter writes a cleanup as a second +1 rather than a subtraction?",
+      "why_it_matters": "The same integer doubling applies to any such opcode, and this bit record does not identify the complex compiler.",
+      "first_step": "Find the complex gate exporter and read the coefficient on the gate that inverts one source write.",
+      "blocked_by": "This package reads only the two pinned bit files."
+    }
+  ]
+}
