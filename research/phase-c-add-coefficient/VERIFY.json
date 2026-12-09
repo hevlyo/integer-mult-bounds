@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/e8-bit-carrier-skeleton/code/bit/export_records.py",
+    "research/e8-bit-p111-tuned/vendor/pr510/e8-r480-nine-stage/vendor/e8-r715-eleven-stage-whole/code/global_k.py"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 60,
+      "checks": "Pinned exporter emits phase-B and phase-C ADDs at coefficient +1; signed integer replay doubles; odd XOR restores; negated phase-C restores; even phase-C does not; reverse-cover negation inverts the integer image; eight-bank signs restore for K=1 and K=2 and reverse +1 does not."
+    }
+  ]
+}
