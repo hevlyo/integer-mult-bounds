@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "supplier-boundary-audit",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "supplier-boundary-audit",
+    "question": "Does one selected supplier obligation follow from its actual source-bound checks?",
+    "starting_points": [
+      "certificates/selected-result.json",
+      "research/owner-boundary-audit/README.md"
+    ],
+    "methods": [
+      "Trace one hypothesis through the source, checker and complete caller.",
+      "Construct one semantically invalid but superficially well-formed fixture and test rejection."
+    ],
+    "acceptance_gate": "Pin the current sources and one obligation; the historical owner audit is an example, not evidence of a current bug.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/owner-boundary-audit/verify.py"
+      ],
+      "expected": "PASS_PR626_NEXT_TOUCH_BOUNDARY_AUDIT",
+      "inspect": "Identify why the timing-only omission passes but the full production controller still rejects it.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Choose one current supplier obligation and trace whether its acceptance depends on an independent check.",
+    "bottleneck_link": "Closing a current acceptance gap or proof obligation strengthens reliability even without changing kappa.",
+    "allowed_variations": [
+      "Audit one named current condition using a new semantic counterexample."
+    ],
+    "scope_change_triggers": [
+      "Reporting the historical timing-only diagnostic as a new current acceptance bug."
+    ],
+    "overlap_terms": [
+      "owner boundary",
+      "bridge omission",
+      "hosting"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the selected PR1094 T16 phase table, does acceptance by the composed owner audit (R1-R7, X1, X2) imply the port-basis pending-axis binding?",
+  "scope_change_reason": "The card's question is unchanged in kind: one named current obligation against the checks that actually run. The obligation is pending-axis binding. The historical PR626 timing-only bridge omission was the orientation control and is not a new current acceptance bug.",
+  "bottleneck_link": "The selected complex supplier is the binding side. Isolating a chart obligation that the composed owner audit does not imply strengthens that supplier's interface without changing kappa or the selected frontier.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the published owner audit and chart scan, the one hosted 2^80 token on child 0 port 0 index 0, the one unhosted 2^80 token on child 10 port 0 index 0, the in-family duplicate control, and the occupancy census. No parameter search and no cold replay.",
+  "outcome": "negative-result",
+  "evidence": "PASS_PENDING_AXIS_TOKEN_GAP. Published audit: 69120 roles, deficit 5120, 2016 X2 checks, 17819 charts, 11 controls. Hosted 2^80 token: owner audit unchanged, chart keys (port 0, child 0, offset 0, widths 8 and 9) rejected. Unhosted 2^80 token: owner audit and all 17819 charts unchanged. Sibling duplicate rejected by X2.",
+  "author": "Donated research session",
+  "ai_assistance": "Substantial AI assistance prepared this package, its verifier, and the notes. No coding-agent product is named.",
+  "open_questions": [
+    {
+      "question": "Does the strict PR1094 replay reject the hosted child-0 port-0 index-0 replacement of basis vector 13 by 2^80, and at which predicate?",
+      "why_it_matters": "The extracted chart lookup rejects the two hosted keys, but the production controller also binds routes, sigma streams, and idle-remainder frames. A pass there would be an acceptance gap; a rejection would name the independent check.",
+      "first_step": "In a fresh work directory, change only that one phase token and run the pinned verify_t16.py from research/complex-t16-rare-pattern-exchanges/upstream1087.tar.gz.",
+      "blocked_by": "The checked native baseline and make frontier1094-verify were not run in this session."
+    },
+    {
+      "question": "Does any checker executed by that strict replay reject 2^80 at unhosted child 10, port 0, index 0?",
+      "why_it_matters": "The hosted-chart predicate never reads that bin, and the composed owner audit accepts the token. An unread non-basis axis is a different gap from the hosted rejection.",
+      "first_step": "Overlay only that token and run the same pinned verify_t16.py. Do not substitute a transposition of two existing legal axes.",
+      "blocked_by": "The same cold replay was not run. Child 10 ports 0 through 20 are the only fully unhosted positive-rank bins."
+    }
+  ]
+}
