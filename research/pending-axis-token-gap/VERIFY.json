@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/community-batch1099-audit/check_frontier1094.py",
+    "research/community-k492-audit/pr622/replay/baseline558/complex-global/base/split-centres/CANONICAL-WORD.json.gz",
+    "research/community-k492-audit/pr622/replay/baseline558/complex-global/base/work/complex-nine-native/DATA-PHASES.json",
+    "research/complex-k492-owner-repair/vendor/multicold/vendor/pr558/vendor/pr552/complex-global/vendor535/inputs/ROUND20-PARENT-TEMPLATE.json.gz",
+    "research/complex-t16-rare-pattern-exchanges/data/OWNERS.json.gz",
+    "research/complex-t16-rare-pattern-exchanges/data/PLAN.json",
+    "research/complex-t16-rare-pattern-exchanges/data/SPEC.json",
+    "research/complex-t16-rare-pattern-exchanges/upstream1087.tar.gz",
+    "research/gauge44-slots-t16/t16/indep16.py",
+    "research/t16-owner-audit-seed67/inputs/k8-seven-slot-word.json.gz",
+    "research/t16-owner-audit-seed67/verify.py"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Hash-pins the 11 live inputs, binds the port-basis and frame.index source text, checks upstream t16/indep16.py byte identity, then requires the published owner audit and 17819 charts to pass, the hosted 2^80 token to keep that audit while rejecting two chart keys, the unhosted 2^80 token to change neither, and an in-family duplicate token to be rejected by X2."
+    }
+  ]
+}
