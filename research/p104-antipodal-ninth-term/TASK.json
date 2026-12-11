@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "complex-masked-decoder",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "complex-masked-decoder",
+    "question": "Can one specified masked or overcomplete decoder improve the complete moment budget?",
+    "starting_points": [
+      "research/complex-decoder-field-extension-seed44/README.md",
+      "research/complex-frame-pair-decoders/README.md"
+    ],
+    "methods": [
+      "Synthesize a decoder with exact coefficients and fully priced helper endpoints.",
+      "Bound the best possible budget for a fixed support alphabet before synthesis."
+    ],
+    "acceptance_gate": "Change an assumption of the eight-term all-pairs bound and count all copied information, frames and restoration.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/complex-decoder-field-extension-seed44/verify.py"
+      ],
+      "expected": "PASS_COMPLEX_DECODER_FIELD_EXTENSION_S44",
+      "inspect": "Locate the excluded classes: masked identities, at least nine terms, and deeper punctures.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Choose one finite support alphabet and test exact decoding constraints before building a whole network.",
+    "bottleneck_link": "A cheaper fully realized decoder could increase deficit or lower recursive cost on the binding complex side.",
+    "allowed_variations": [
+      "Select a specific masked or overcomplete family with exact labels and supports."
+    ],
+    "scope_change_triggers": [
+      "Repeating the exact eight-term all-pairs search inside its proved scope."
+    ],
+    "overlap_terms": [
+      "masked decoder",
+      "overcomplete",
+      "eight-term"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the pinned PR717 P104 all-pairs hit, every antipodal ninth term (d+e)(t/2) and (d-e)(t/2) has copied-information cost at least 57, and 57 is attained.",
+  "scope_change_reason": "The card permits one overcomplete family with exact labels. The eight-term hypothesis is relaxed only for an antipodal row perturbation of one term of this pinned 104-line support. Masked identities and arbitrary nine-term factorizations are not included. Frame and restoration charges are set to zero, and the copy sum still rises.",
+  "bottleneck_link": "The complex supplier binds, and its decoder constant is this copy cost. A ninth term was an excluded route toward a cheaper constant. This shape raises the constant from 56 to at least 57 before any frame or restoration charge, so it cannot improve the moment.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop when every complex antipodal perturbation of this hit is classified. Do not search arbitrary nine-term factorizations in this session.",
+  "outcome": "negative-result",
+  "evidence": "PASS_P104_ANTIPODAL_NINTH_TERM. All eight terms have 52 distinct pairing rows spanning F2^7 with hyperplane maximum 30. Singleton extensions attain cost 57 and left rank 9; halving costs 63 at left rank 8; a 22-line cut costs 62 at left rank 9. Proof: PROOF.md.",
+  "author": "Riquelme Soares",
+  "ai_assistance": "Substantial AI assistance was used for orientation, the packing argument, the checker, and the write-up.",
+  "open_questions": [
+    {
+      "question": "Can a nine-term all-pairs decoder on this same P104 hit beat copy cost 56 when the new column vector is not a scalar multiple of one of the eight hit columns?",
+      "why_it_matters": "The antipodal shape is the direct way to spend a rank-1 residual on a single term. A cheaper nine-term constant would have to use a different column, and only then could it matter to the binding complex moment.",
+      "first_step": "Keep the eight root-span columns of this hit, add one new root-span column, and decide whether any exact left residual of rank at most 1 has pairing-rank sum below 56.",
+      "blocked_by": "No normal form yet reduces that residual to a finite support list. This package's cover argument uses the duplicated column and does not apply."
+    },
+    {
+      "question": "Does every admissible frame-pair P104 hit have 52 distinct pairing rows and hyperplane maximum 30?",
+      "why_it_matters": "The constant 57 uses this hit's packing. The same antipodal shape on another cost-56 frame could have a different floor.",
+      "first_step": "Run the 127-hyperplane census on one exact cost-56 decoder from each of the 896 admissible frames.",
+      "blocked_by": "Those frames are not an input of this package. The census is finite but was not run."
+    }
+  ]
+}

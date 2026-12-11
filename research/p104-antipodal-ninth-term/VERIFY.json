@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/complex-frame-pair-decoders/inputs/pr717/P104_HIT_flip_3a.txt",
+    "research/complex-frame-pair-decoders/verify.py"
+  ],
+  "commands": [
+    {
+      "argv": ["{python}", "-B", "{package}/verify.py"],
+      "timeout_seconds": 120,
+      "checks": "Pinned hit identity and cost 56; 127-hyperplane packing on all eight terms; exact nine-term witnesses of costs 57, 62 and 63; left ranks 9, 9 and 8; empty-column return to cost 56; three negative controls."
+    }
+  ]
+}
