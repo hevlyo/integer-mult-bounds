@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 60,
+      "checks": "Square identities for the two GL2 deviations, equality of the length-two and length-four spans, the ab+s functional on the commutator and on length-three words, a mutated product, and the C4 contrast."
+    }
+  ]
+}
