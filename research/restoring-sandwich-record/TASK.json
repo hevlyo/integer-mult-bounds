@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "connector-alphabet-change",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "connector-alphabet-change",
+    "question": "Does one explicit extension of the connector alphabet offer a favorable completed budget?",
+    "starting_points": [
+      "research/universal-connector-boundary/README.md",
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Construct and charge a legal extra operation on a minimal instance.",
+      "Prove a target-specific bound after adding one specified operation family."
+    ],
+    "acceptance_gate": "State which fixed-alphabet premise changes and charge its implementation; do not declare it free.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/universal-connector-boundary/verify.py"
+      ],
+      "expected": "PASS_UNIVERSAL_CONNECTOR_BOUNDARY",
+      "inspect": "Reproduce the 945-pairing control, then read Exact interface to list the allowed calls.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Add exactly one legally priced operation and test a tiny dirty-input instance before enumerating larger cases.",
+    "bottleneck_link": "A new legal connector operation could change recursive interface cost; a larger census in the same alphabet is a separate side result.",
+    "allowed_variations": [
+      "Choose one additional operation and a small source count for its first counterexample."
+    ],
+    "scope_change_triggers": [
+      "Keeping the alphabet and only increasing the source count; record this as a changed assignment."
+    ],
+    "overlap_terms": [
+      "universal connector",
+      "source-toggle",
+      "connector alphabet"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On one output and at most two sources, does the single new record S_j = (B_j, A, B_j), charged one dispatch plus three map additions, beat the fixed dirty-connector bill?",
+  "scope_change_reason": "The card's first experiment is one priced operation on a tiny dirty instance before a larger census. The domain is one output and one or two sources. The five-source 31-mask batch is left open. The alphabet does change: S_j is a new record, so this is not the trigger that keeps the old alphabet and only raises the source count.",
+  "bottleneck_link": "A legal connector record with fewer instruction dispatches can lower recursive interface cost. Constituent map additions stay at the support bound, so this does not change the selected histogram or kappa.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop once the one- and two-source ledgers are exhaustive. Do not enumerate five-source masks in this session.",
+  "outcome": "partial",
+  "evidence": "PASS_RESTORING_SANDWICH_RECORD one_source=6 two_source=8 old_one=8 old_two=12 both_two=16 additions_two=6 dense=536 controls=5 no_new_kappa. Predecessor control PASS_UNIVERSAL_CONNECTOR_BOUNDARY pairings=945 max_coverage=31 queries=74 leaves=182.",
+  "author": "Donated research session",
+  "ai_assistance": "Substantial AI assistance was used for the schedule search, the checker, and the package note. No product brand is part of the claim. No independent human review or proof-assistant acceptance is claimed.",
+  "open_questions": [
+    {
+      "question": "Can restoring sandwiches S_j, still charged one dispatch plus three additions, beat 74 queries (148 ledger units) on the five-source all-31-nonzero-mask batch?",
+      "why_it_matters": "That batch is the predecessor's exact optimum. A lower fully charged bill would be an interface saving on the same universal target, still short of a new kappa.",
+      "first_step": "Search mixed B, A and S schedules whose prefix differences cover all 31 nonzero masks, with even source use and a restored connector, and compare the ledger with 148.",
+      "blocked_by": "One S_j contributes only the singleton mask plus dirt. The two-source optimum does not select the five-source word, and this session stops at the tiny instance."
+    }
+  ]
+}
