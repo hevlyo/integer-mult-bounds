@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "connector-alphabet-change",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "connector-alphabet-change",
+    "question": "Does one explicit extension of the connector alphabet offer a favorable completed budget?",
+    "starting_points": [
+      "research/universal-connector-boundary/README.md",
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Construct and charge a legal extra operation on a minimal instance.",
+      "Prove a target-specific bound after adding one specified operation family."
+    ],
+    "acceptance_gate": "State which fixed-alphabet premise changes and charge its implementation; do not declare it free.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/universal-connector-boundary/verify.py"
+      ],
+      "expected": "PASS_UNIVERSAL_CONNECTOR_BOUNDARY",
+      "inspect": "Reproduce the 945-pairing control, then read Exact interface to list the allowed calls.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Add exactly one legally priced operation and test a tiny dirty-input instance before enumerating larger cases.",
+    "bottleneck_link": "A new legal connector operation could change recursive interface cost; a larger census in the same alphabet is a separate side result.",
+    "allowed_variations": [
+      "Choose one additional operation and a small source count for its first counterexample."
+    ],
+    "scope_change_triggers": [
+      "Keeping the alphabet and only increasing the source count; record this as a changed assignment."
+    ],
+    "overlap_terms": [
+      "universal connector",
+      "source-toggle",
+      "connector alphabet"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the signed 3x3 obstruction and its 288-matrix orbit, one charged coefficient-pm2 source step lowers the dispatch count from 14 to 13, while 12 stays impossible.",
+  "scope_change_reason": "Refined from the characteristic-two universal connector to the signed three-by-three obstruction. A coefficient-2 step is the zero map in characteristic two, so it cannot extend that alphabet. The changed premise is the signed model's exclusion of every scalar other than pm1: only a source step of coefficient pm2 is added, and its dispatch, one compute map, one uncompute map and two target additions are charged. This is not a larger census in the old unit alphabet.",
+  "bottleneck_link": "A charged connector-alphabet change removes one complete source query from this minimal signed batch whenever a dispatch or a map application has positive price. The selected complex supplier still binds, and this interface is not claimed inside that supplier, so kappa is unchanged. The result is a scoped interface saving, not a new child histogram.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the canonical 13-query witness, the 720-path exclusion of 12, and the signed-permutation orbit. Do not search coefficient pm3 or a doubled readout in this session.",
+  "outcome": "completed",
+  "evidence": "PASS_SIGNED_DOUBLE_SOURCE_STEP orbit=288 queries=13 unit_queries=14 paths=720 dispatches=13 compute_maps=13 uncompute_maps=13 additions=14 digest=a00b05639dd0aed0c2056dc8180b66a8206ae6830b3896f99c277e4c9a845ac7. Free-module replay and inverse succeed on every orbit word. Deleting the double fails over Z and is a no-op over F2.",
+  "author": "AI-assisted session",
+  "ai_assistance": "Substantial AI assistance with the algebra, the verifier and the package notes. No independent human review is claimed.",
+  "open_questions": [
+    {
+      "question": "Does one charged readout of coefficient pm2, together with this source step, admit a correct 12-dispatch word for the canonical matrix?",
+      "why_it_matters": "The 13-dispatch bound uses readout coefficients pm1. A doubled readout changes cancellation of the initial connector dirt and could remove another call.",
+      "first_step": "Keep the B and D source alphabet, allow at most one doubled readout, and search length-12 words whose integer coefficient of z_initial is zero.",
+      "blocked_by": "Intermediate coefficient vectors are no longer the 720 unit paths, so the search is finite only after an explicit height bound."
+    }
+  ]
+}
