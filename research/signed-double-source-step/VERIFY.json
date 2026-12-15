@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/signed-connector-obstruction/README.md",
+    "research/universal-connector-boundary/README.md"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Canonical and 288-orbit free-module identities and inverses, 720-path exclusion of 12 queries, unfolded charge 13 versus 14, and failure controls for a deleted double, a unit substitute, a free dispatch, coefficients outside pm1, and the characteristic-two collapse."
+    }
+  ]
+}
