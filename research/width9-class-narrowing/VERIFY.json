@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/complex-k492-owner-repair/vendor/multicold/engines/moment.py",
+    "research/complex-t16-rare-pattern-exchanges/data/SPEC.json",
+    "research/gauge44-slots/data/PLAN.json",
+    "research/heterogeneous-owner-assembly/CATALOGUE.json"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Selected endpoint, width-8 and width-1 roots, 1/99 rejection for every uniform drop, bins 49-51, class removal, extra rank-1 and depleted rank-48 controls, and the retired-capacity contrast."
+    }
+  ]
+}
