@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "connector-alphabet-change",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "connector-alphabet-change",
+    "question": "Does one explicit extension of the connector alphabet offer a favorable completed budget?",
+    "starting_points": [
+      "research/universal-connector-boundary/README.md",
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Construct and charge a legal extra operation on a minimal instance.",
+      "Prove a target-specific bound after adding one specified operation family."
+    ],
+    "acceptance_gate": "State which fixed-alphabet premise changes and charge its implementation; do not declare it free.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/universal-connector-boundary/verify.py"
+      ],
+      "expected": "PASS_UNIVERSAL_CONNECTOR_BOUNDARY",
+      "inspect": "Reproduce the 945-pairing control, then read Exact interface to list the allowed calls.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Add exactly one legally priced operation and test a tiny dirty-input instance before enumerating larger cases.",
+    "bottleneck_link": "A new legal connector operation could change recursive interface cost; a larger census in the same alphabet is a separate side result.",
+    "allowed_variations": [
+      "Choose one additional operation and a small source count for its first counterexample."
+    ],
+    "scope_change_triggers": [
+      "Keeping the alphabet and only increasing the source count; record this as a changed assignment."
+    ],
+    "overlap_terms": [
+      "universal connector",
+      "source-toggle",
+      "connector alphabet"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the signed 3x3 obstruction, does one charged readout of coefficient \u00b12, computing A_i(z) once and adding that image twice, reduce the uniform query ledger or the pinned factor-leaf bill?",
+  "scope_change_reason": "Coefficient 2 is the zero map in characteristic two, so the extension cannot be tested by enlarging the five-source binary connector. The alphabet gains one readout family and source steps stay unit coefficient \u00b11.",
+  "bottleneck_link": "A connector operation changes recursive interface cost only when its charged bill beats the incumbent. Uniform query prices fall by one dispatch, one compute and one uncompute; the pinned unequal leaf bill rises from 308 to at least 328. Neither change is admitted to the selected supplier, so kappa is unchanged.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the 720 six-step paths, the dispatch and addition case split, and the pinned leaf comparison. Do not search other coefficients or retune factor prices.",
+  "outcome": "completed",
+  "evidence": "PASS_SIGNED_DOUBLE_READOUT paths=720 covers=192 by_output=72,72,48 dispatches=13 additions=14 leaves=328 unit_leaves=308 orbit=288 digest=bbeff2d1e327435db64934be224f1d6a1e198551cb0b9d8c019affd62d5348f1",
+  "author": "AI-assisted research session",
+  "ai_assistance": "Substantial AI assistance was used for the schedule search, the verifier and the package notes. No independent human review is claimed.",
+  "open_questions": [
+    {
+      "question": "Can one coefficient-\u00b13 readout, charged as one compute and three additions, push the addition bill below 14?",
+      "why_it_matters": "Additions stay at 14 and are the tied resource when only additions are priced. Three is the next odd coefficient that can cancel an even unit count.",
+      "first_step": "Admit that one extra family on the same 720 paths and rerun the count-shape scan.",
+      "blocked_by": "This verifier has no coefficient-\u00b13 symbol, and a failing scan would not price a supplier schedule."
+    },
+    {
+      "question": "Where, if anywhere, does the selected owner map expose a signed connector whose output prices are cheaper than twice its cheapest source query?",
+      "why_it_matters": "That inequality is exactly when the doubled readout beats the unit leaf optimum.",
+      "first_step": "Name one hosted boundary in the selected review whose six operator prices can be read off, and compare min p_A with 2 min p_F.",
+      "blocked_by": "This interface is not instantiated in the selected supplier, and the cold replay was not run."
+    }
+  ]
+}
