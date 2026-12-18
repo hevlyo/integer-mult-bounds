@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "bit-helper-contract",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "bit-helper-contract",
+    "question": "Can one precisely specified helper-mixing word satisfy a replacement for the inherited H2/K interface?",
+    "starting_points": [
+      "research/r439-bsection-stars-seed01/README.md",
+      "research/r439-copy-path-sharing-barrier/README.md"
+    ],
+    "methods": [
+      "Derive a replacement interface lemma and price its implementation.",
+      "Seek an exact dirty-input or chronological-cut counterexample to the proposed replacement."
+    ],
+    "acceptance_gate": "A full boundary contract and paid profile; unchanged scalar counts alone are insufficient.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/r439-bsection-stars-seed01/verify.py"
+      ],
+      "expected": "PASS_R439_BSECTION_STARS",
+      "inspect": "Compare the two false H2/K flags with the unchanged paid profile in its README.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Write one replacement H2/K implication for a single helper-star operation, then try to falsify it on dirty inputs.",
+    "bottleneck_link": "A legitimate replacement could admit a cheaper bit circuit; scalar savings alone do not alter the selected moment.",
+    "allowed_variations": [
+      "Choose one helper-star or quartet instance; narrow to one boundary implication."
+    ],
+    "scope_change_triggers": [
+      "Changing only source count or scalar addition count without an interface argument."
+    ],
+    "overlap_terms": [
+      "H2_D_frame0_targets_from_helpers",
+      "K_equals_D",
+      "helper-star"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the pinned 11500-ADD candidate, does the integer coefficient map of the restored star with center 58 and leaves 38 and 100 equal its F2 parent boundary, as a replacement for the false H2 and K flags?",
+  "scope_change_reason": "The card's whole-word H2/K defect, restoration deferral and omission censuses are already recorded. This note keeps one helper-star operation and replaces the proposed F2 boundary with the integer coefficient map of the same additions, then falsifies that replacement on dirty inputs. The identity is checked on every star component of this candidate so the witness is not isolated by hand.",
+  "bottleneck_link": "A replacement that invoiced the F2 map as the integer transfer would miss coefficient 2 on the star locus. The paid rank profile is unchanged, so the selected moment is unchanged and the complex side still binds.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the witness star, the 162-component identity, and the three-helper full-D replay. Do not search another star forest or edit the candidate.",
+  "outcome": "completed",
+  "evidence": "PASS_STAR_LEAF_INTEGER_SPLIT components=162 locus=555 witness=58 leaves=38,100 dirty=5/1 full53=2,3,5/0,1,1 profile=5129 no_new_kappa. Orientation PASS_R439_BSECTION_STARS.",
+  "author": "research session",
+  "ai_assistance": "Substantial AI assistance was used for the coefficient argument, the verifier and the overlap check.",
+  "open_questions": [
+    {
+      "question": "For each of the 555 locus targets, what is the integer excess of that leaf at the full D endpoint after the 306 target shears?",
+      "why_it_matters": "The supplier boundary is the whole D map. Target 53 already moves from an isolated excess of 2 to endpoint coefficient 3 of leaf 38, so the shears are not a spectator.",
+      "first_step": "Factor the endpoint coefficient of one leaf as the integer action of E inverse on that leaf's injection vector, and compare it with the F2 image on the nine targets in leaf 100's locus.",
+      "blocked_by": "The integer matrix of E is not the F2 matrix. Target-to-target integer coefficients on the full replay are not confined to {0, 1}, and this package does not compute that matrix."
+    }
+  ]
+}
