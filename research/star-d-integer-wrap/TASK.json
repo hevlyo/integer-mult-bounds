@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "bit-helper-contract",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "bit-helper-contract",
+    "question": "Can one precisely specified helper-mixing word satisfy a replacement for the inherited H2/K interface?",
+    "starting_points": [
+      "research/r439-bsection-stars-seed01/README.md",
+      "research/r439-copy-path-sharing-barrier/README.md"
+    ],
+    "methods": [
+      "Derive a replacement interface lemma and price its implementation.",
+      "Seek an exact dirty-input or chronological-cut counterexample to the proposed replacement."
+    ],
+    "acceptance_gate": "A full boundary contract and paid profile; unchanged scalar counts alone are insufficient.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/r439-bsection-stars-seed01/verify.py"
+      ],
+      "expected": "PASS_R439_BSECTION_STARS",
+      "inspect": "Compare the two false H2/K flags with the unchanged paid profile in its README.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Write one replacement H2/K implication for a single helper-star operation, then try to falsify it on dirty inputs.",
+    "bottleneck_link": "A legitimate replacement could admit a cheaper bit circuit; scalar savings alone do not alter the selected moment.",
+    "allowed_variations": [
+      "Choose one helper-star or quartet instance; narrow to one boundary implication."
+    ],
+    "scope_change_triggers": [
+      "Changing only source count or scalar addition count without an interface argument."
+    ],
+    "overlap_terms": [
+      "H2_D_frame0_targets_from_helpers",
+      "K_equals_D",
+      "helper-star"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the pinned 11500-ADD candidate, do the 306 reverse target additions implement E inverse over the integers, so that the F2 D boundary is also the integer D boundary?",
+  "scope_change_reason": "The card's whole-word H2/K defect is already recorded, and the isolated-star integer split is predecessor work. This note keeps one helper-star word and tests the full D wrap: whether reverse target addition is E inverse over Z. The replacement is falsified on unused helpers and on dirty targets.",
+  "bottleneck_link": "A replacement that invoiced the F2 D map as the integer transfer would miss reverse-ADD coefficients up to 106 on targets and up to 20 on helper columns. The paid rank profile is unchanged, so the selected moment is unchanged and the complex side still binds.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the prepared {0,1,2} census, the reverse-ADD integer maps, the signed-reverse control, and the dirty witnesses. Do not reprice a signed opcode or edit the candidate.",
+  "outcome": "negative-result",
+  "evidence": "PASS_STAR_D_INTEGER_WRAP locus=555 prepared=0,1,2 unused_max=11 leaf_max=20 y_max=106 dirty=5/1 profile=5129 no_new_kappa. Orientation PASS_R439_BSECTION_STARS.",
+  "author": "research session",
+  "ai_assistance": "Substantial AI assistance was used for the coefficient argument, the verifier and the overlap check.",
+  "open_questions": [
+    {
+      "question": "If the 306 reverse gates subtracted, and helper restoration also subtracted, would the integer D map equal the F2 map on this candidate?",
+      "why_it_matters": "Reverse subtraction already restores the integer target identity. The remaining gap is the helper injection, including the 555 prepared doubles and the integer action of E inverse on 0/1 columns.",
+      "first_step": "Replay that signed schedule on the 41 unused helpers and on leaf 38, and compare every target coefficient with the F2 bit.",
+      "blocked_by": "The shipped exporter records additions. A signed reverse would be a different opcode contract, and this package does not reprice it."
+    }
+  ]
+}
