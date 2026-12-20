@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "files": [
+    {
+      "path": "certificates/selected-result.json",
+      "usage": "provenance",
+      "git_blob": "ae6a99f28aa468649eb66a361e764d769363bf11",
+      "sha256": "10b9e340fd8e354a37a0c4813c90e5de1dd42044b5f6aca4a3fc5a42b685fa32"
+    },
+    {
+      "path": "docs/research/agent-task-catalog.json",
+      "usage": "provenance",
+      "git_blob": "c05fafaa25ba95b2d5af86b1800427198e3d20eb",
+      "sha256": "89b5928bc92c81e2647b6d702a7ad85a6795b8f44e2eb267b2ff3145d8f2b2ce"
+    },
+    {
+      "path": "research/community-frontier1094-audit/REPLAY.json",
+      "usage": "input",
+      "git_blob": "2cfb7fffa7cd78f418be16c13224c3206b6d0183",
+      "sha256": "ce0678fa7abaab221de74baeace0c6696d5ea23a36719a58cff230215a06aae7"
+    },
+    {
+      "path": "research/community-frontier1094-audit/SELECTED-SOURCE.json",
+      "usage": "input",
+      "git_blob": "6a75493790b4eff9c4a98051ef8b01d6aad0d5a8",
+      "sha256": "79b3de5db3dbcb9829789ba58e9e45758926031e2a7d80667a08429d369be53b"
+    },
+    {
+      "path": "research/community-k492-audit/pr622/replay/baseline558/complex-global/base/work/complex-nine-native/DATA-PHASES.json",
+      "usage": "input",
+      "git_blob": "d9a4f84211182ca200c081ea061d724c8a2cfb70",
+      "sha256": "c5916ff312678f12aba403847643fbbc29f643acec60bdf836fa56cd3e8251fa"
+    },
+    {
+      "path": "research/complex-k492-owner-repair/vendor/multicold/vendor/pr558/vendor/pr552/complex-global/vendor535/inputs/ROUND20-PARENT-TEMPLATE.json.gz",
+      "usage": "input",
+      "git_blob": "3e28a9b59f8fde608e59ebd5fbdbc22ca54558d4",
+      "sha256": "025448abdf2012d327e50a009084e1501690d05e650300d2982836aa0350ae00"
+    },
+    {
+      "path": "research/complex-t16-rare-pattern-exchanges/data/OWNERS.json.gz",
+      "usage": "input",
+      "git_blob": "d3ba33d7e703a3229d9fb8a360f69d2f318bbb70",
+      "sha256": "87902c528dfab7d503dcf8a784260e3ab6fb7424c418a1820f7261f25be7b6bc"
+    },
+    {
+      "path": "research/complex-t16-rare-pattern-exchanges/upstream1087.tar.gz",
+      "usage": "input",
+      "git_blob": "2970ef79b0441e937449bed30f68f2e0558186ba",
+      "sha256": "d4acf04daef85d4514f80ec5fcd2492d0c60e5d6c49fa71b3e6523f8db2dea86"
+    },
+    {
+      "path": "research/gauge44-slots-t16/code/audit_allcold.py",
+      "usage": "input",
+      "git_blob": "923bf7b675ca09f4d2633e7e53f16a1b23b6d5bc",
+      "sha256": "1467a2acb654e62552c69fb9a7c4c85f70a02120881d222313865058ab71a6cc"
+    },
+    {
+      "path": "research/gauge44-slots-t16/code/invoice_allcold.py",
+      "usage": "input",
+      "git_blob": "d1dd2212917ad1e7f099287a141f741fd52bdcf6",
+      "sha256": "71eb57514e28ced97251e0507105f654f59885ec4d40486a780bf166098858a8"
+    },
+    {
+      "path": "research/gauge44-slots-t16/evidence/audit/IDLE-REMAINDER-FRAMES.json",
+      "usage": "input",
+      "git_blob": "1c86a8a01d1d133a87cdc1928e9119edc634ec0e",
+      "sha256": "95f5165a10dd187000dba9e55afbc1b7dce5a315cfedfa72e4f8344471149048"
+    },
+    {
+      "path": "research/gauge44-slots-t16/evidence/audit/OWNERS-AND-PROFILE.json",
+      "usage": "input",
+      "git_blob": "bdb9441b7efc06b56585502ed0856d8dec8e1591",
+      "sha256": "a32ecc0d5387d65648e1ff284209122860ee37aaba43ce2dd12024c4bc394313"
+    },
+    {
+      "path": "research/gauge44-slots-t16/evidence/global/IDLE-REMAINDER-FRAMES.json.gz",
+      "usage": "input",
+      "git_blob": "3562e60f057d4ee0bb20b1d0ba3d759d08c83d1d",
+      "sha256": "734fd9bbe0afa2cc1e492bb7effef1aa8f0d8926ab1d9420d64c30045b30e784"
+    },
+    {
+      "path": "research/gauge44-slots-t16/verify_t16.py",
+      "usage": "input",
+      "git_blob": "4794150c4cf96cf1c445e2650800e636809fa06c",
+      "sha256": "050e2dfba59911b8f29fd94422833d421367a0ad01c5e4ae916a75a235ee5e46"
+    },
+    {
+      "path": "research/t16-owner-audit-seed67/verify.py",
+      "usage": "input",
+      "git_blob": "3ff276c3040ec4a52db932e0bcdd31df5a3cf0a4",
+      "sha256": "f6e27f76c9ccb87b3ce6c5e673588338a09847d22771da7b3f28579661c9404b"
+    }
+  ]
+}
