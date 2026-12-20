@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "supplier-boundary-audit",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "supplier-boundary-audit",
+    "question": "Does one selected supplier obligation follow from its actual source-bound checks?",
+    "starting_points": [
+      "certificates/selected-result.json",
+      "research/owner-boundary-audit/README.md"
+    ],
+    "methods": [
+      "Trace one hypothesis through the source, checker and complete caller.",
+      "Construct one semantically invalid but superficially well-formed fixture and test rejection."
+    ],
+    "acceptance_gate": "Pin the current sources and one obligation; the historical owner audit is an example, not evidence of a current bug.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/owner-boundary-audit/verify.py"
+      ],
+      "expected": "PASS_PR626_NEXT_TOUCH_BOUNDARY_AUDIT",
+      "inspect": "Identify why the timing-only omission passes but the full production controller still rejects it.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Choose one current supplier obligation and trace whether its acceptance depends on an independent check.",
+    "bottleneck_link": "Closing a current acceptance gap or proof obligation strengthens reliability even without changing kappa.",
+    "allowed_variations": [
+      "Audit one named current condition using a new semantic counterexample."
+    ],
+    "scope_change_triggers": [
+      "Reporting the historical timing-only diagnostic as a new current acceptance bug."
+    ],
+    "overlap_terms": [
+      "owner boundary",
+      "bridge omission",
+      "hosting"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the selected PR1094 owner map, do the idle-remainder tails follow from the selected-source pin of the T16 idle-remainder frame receipt?",
+  "scope_change_reason": "The card asks whether one current supplier obligation follows from its source-bound checks. The named obligation is the unused pending-axis tail of each selected idle remainder. The historical PR626 timing diagnostic is orientation only.",
+  "bottleneck_link": "A selected hosting receipt that names the wrong remainder tails cannot support a later change to idle-child axes or pending offsets. The paid profile and kappa stay unchanged; the complex side still binds.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the selected remainder census, the tail disjointness check, the historical receipt mismatch, and the three controls. Do not emit the cold controller or reprice kappa.",
+  "outcome": "negative-result",
+  "evidence": "PASS_SELECTED_IDLE_REMAINDER_TAILS roles=69120 remainders=7526 full=24730 idle=1:2276,3:377,7:7,48:4866 tails_sha256=b6b26cbe7c373b8af4ce8b37164783dc55e0af130d99b7c2441effc1b272de44 historical_children=2759 historical_replicas=8 witness=0/0/58/282 no_new_kappa. Orientation PASS_PR626_NEXT_TOUCH_BOUNDARY_AUDIT.",
+  "author": "research session",
+  "ai_assistance": "Substantial AI assistance was used to choose the obligation, recompute the remainder tails, write the checker and record the source pins.",
+  "open_questions": [
+    {
+      "question": "Does the fresh T16 controller emission write an idle-remainder frame digest equal to b6b26cbe7c373b8af4ce8b37164783dc55e0af130d99b7c2441effc1b272de44?",
+      "why_it_matters": "The selected-source pin currently names the historical eight-replica receipt. A matching fresh digest would bind the recomputed tails to the emitted controller export.",
+      "first_step": "Run the pinned verify_t16.py emission far enough to write IDLE-REMAINDER-FRAMES, then compare uncompressed_frames_sha256 with the digest in this package.",
+      "blocked_by": "This session did not run the cold T16 emission or make frontier1094-verify."
+    }
+  ]
+}
