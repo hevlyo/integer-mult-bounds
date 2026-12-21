@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "task_id": "uniform-transfer-audit",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "uniform-transfer-audit",
+    "question": "Can one exact all-size/compiler, precision, hosting or restoration implication be proved or falsified?",
+    "starting_points": [
+      "certificates/selected-result.json",
+      "docs/audit.md"
+    ],
+    "methods": [
+      "Prove one missing implication with explicit quantified hypotheses.",
+      "Find an exact counterexample at the claimed interface boundary."
+    ],
+    "acceptance_gate": "Identify the proposition and what would change downstream; do not equate a finite replay with a universal proof.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Read the selected review scope and choose one exact all-size or precision implication.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Write its quantified inputs and conclusion; find a missing hypothesis or construct a minimal exact adversarial instance.",
+    "bottleneck_link": "Finite supplier improvements are useful only under the retained transfer obligations.",
+    "allowed_variations": [
+      "Choose one tape, precision, hosting or restoration lemma."
+    ],
+    "scope_change_triggers": [
+      "Replacing a quantified obligation with another finite smoke test."
+    ],
+    "overlap_terms": [
+      "uniform transfer",
+      "all-size",
+      "precision"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the pinned PR589 and PR555 111-port words, does every target reach its live t-perp during B, with C leaving targets untouched, as the interleaved lemma states?",
+  "scope_change_reason": "The card allows one restoration lemma. The selected review still inherits bit H1-H5. The quantified sentence is the pinned lemma's claim that targets reach t-perp in B. The check is the finite B schedule of the selected words, not an all-size theorem.",
+  "bottleneck_link": "The selected kappa remains conditional on the bit H1-H5 interface. Confirming that the selected word realizes the lemma's t-perp schedule, while the checker would still accept a nested closing climb, separates a word fact from a checker fact.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the two pinned 111-port words and the named mutation controls. Do not open an all-size proof or a cold selected replay.",
+  "outcome": "completed",
+  "evidence": "PASS_SELECTED_BIT_TPERP_SCHEDULE: 111/111 targets on live t-perp after B; itineraries 92*(2,7), 10*(1,7), 9*(7); C touches 0 targets; after C all 661 finals match; omit last B write of target 0 fails F2 while the closing-climb predicate still accepts rank 2.",
+  "author": "hevlyo",
+  "ai_assistance": "Substantial AI assistance drafted the census, independent checker, controls and notes. No product brand is claimed. This is not independent human review.",
+  "open_questions": [
+    {
+      "question": "Does the same B-schedule sentence hold on the historical R420 and R480 120-port words?",
+      "why_it_matters": "Those words are ancestors of the selected bit supplier. A parked target there would show that the 111-port schedule is a later repair.",
+      "first_step": "Replay frames on the pinned R420 word and record each target frame after B.",
+      "blocked_by": "This package loads only the two 111-port words."
+    },
+    {
+      "question": "Can a frame-only mutation of the selected word keep F2 and H1-H5, leave one target strictly inside t-perp after B, and still pass the closing-climb test?",
+      "why_it_matters": "That would exhibit the checker gap on the selected catalogue, not only after a deleted write.",
+      "first_step": "Lower the three operand frames of one last B write so a nested rank-6 frame becomes legal, without changing XOR sources.",
+      "blocked_by": "At each last write on the published word, the only legal frames are t-perp and the full frame."
+    }
+  ],
+  "assignment_seed": "4cc98498deedb64fb525f2a9a708decc",
+  "discussion_writes": "unavailable: no discussion-write tool is configured; no post was sent and the write was not retried"
+}
