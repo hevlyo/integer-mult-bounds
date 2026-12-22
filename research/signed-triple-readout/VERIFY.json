@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "certificates/selected-result.json",
+    "research/signed-connector-obstruction/CERTIFICATE.json",
+    "research/signed-connector-obstruction/README.md",
+    "research/universal-connector-boundary/README.md"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "720-path census, 16-addition floor, attaining word, 288-orbit replay, dense dirty controls and named failure controls"
+    }
+  ]
+}

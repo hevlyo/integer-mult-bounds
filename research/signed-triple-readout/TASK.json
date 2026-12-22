@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "connector-alphabet-change",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "connector-alphabet-change",
+    "question": "Does one explicit extension of the connector alphabet offer a favorable completed budget?",
+    "starting_points": [
+      "research/universal-connector-boundary/README.md",
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Construct and charge a legal extra operation on a minimal instance.",
+      "Prove a target-specific bound after adding one specified operation family."
+    ],
+    "acceptance_gate": "State which fixed-alphabet premise changes and charge its implementation; do not declare it free.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/universal-connector-boundary/verify.py"
+      ],
+      "expected": "PASS_UNIVERSAL_CONNECTOR_BOUNDARY",
+      "inspect": "Reproduce the 945-pairing control, then read Exact interface to list the allowed calls.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Add exactly one legally priced operation and test a tiny dirty-input instance before enumerating larger cases.",
+    "bottleneck_link": "A new legal connector operation could change recursive interface cost; a larger census in the same alphabet is a separate side result.",
+    "allowed_variations": [
+      "Choose one additional operation and a small source count for its first counterexample."
+    ],
+    "scope_change_triggers": [
+      "Keeping the alphabet and only increasing the source count; record this as a changed assignment."
+    ],
+    "overlap_terms": [
+      "universal connector",
+      "source-toggle",
+      "connector alphabet"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Add one charged coefficient-±3 readout family to the signed 3×3 dirty-connector alphabet, keep source steps at ±1, and decide whether the completed addition, dispatch and leaf bills can beat the unit 14-query obstruction.",
+  "scope_change_reason": "Coefficient 3 vanishes in characteristic two, so the card's five-source binary path is the orientation control rather than the minimal instance. The signed 3×3 obstruction is the smallest signed connector on which an odd extra coefficient can change the bill. The helper also listed persistent-boundary; this session kept one connector-alphabet extension.",
+  "bottleneck_link": "A cheaper signed connector schedule would be a recursive-interface saving only after a completed charge. This check asks whether one extra odd readout lowers that charge. The selected kappa is unchanged; the complex supplier remains the binding primitive.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the one-source dirty control, the 720-path census, the 16-addition floor, one attaining word, the 288-orbit replay and the named failure controls. Do not open a mixed ±2/±3 alphabet in the same package.",
+  "outcome": "negative-result",
+  "evidence": "PASS_SIGNED_TRIPLE_READOUT: 192 covering paths, addition floor 16, attaining word with 14 dispatches and 356 leaves against the unit 14/308 bill, digest a2877a0f6be654685fcbf05730efbdb3f734225bd11cce640fe3eb53106a44b3.",
+  "author": "AI-assisted research session",
+  "ai_assistance": "Substantial AI assistance was used for the schedule search, the independent checker, and these notes. No product brand is claimed as an author. No independent human review.",
+  "open_questions": [
+    {
+      "question": "Does a mixed alphabet of unit, ±2 and ±3 readouts beat 14 additions on the signed 3×3 obstruction orbit?",
+      "why_it_matters": "A +3 readout with a -2 and a -1 companion cancels dirt in five additions on that row, below the six-addition floor of a pure ±3 extension. That is the first remaining way an odd extra coefficient could still lower the tied addition bill.",
+      "first_step": "Admit coefficient-±2 and coefficient-±3 readouts together on the same 720 closed source paths and rerun the count-shape scan, charging each extra family.",
+      "blocked_by": "This verifier has no coefficient-±2 symbol. A cheaper mixed word would still need a charged implementation of both extra families and would not by itself change kappa."
+    },
+    {
+      "question": "Does the selected owner map expose a signed connector whose output prices make four computes of one output cheaper than the unit walk?",
+      "why_it_matters": "The triple family is cheaper on leaves only if two extra output computes cost less than repeating the cheapest operator. Without a hosted price vector the interface comparison cannot bind a supplier.",
+      "first_step": "Name one hosted boundary in the selected review whose six operator prices can be read off, and compare 2 min p_A with 2 min p_F.",
+      "blocked_by": "This interface is not instantiated in the selected supplier, and make frontier1094-verify was not run."
+    }
+  ]
+}
