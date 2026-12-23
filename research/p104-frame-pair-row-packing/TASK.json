@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "complex-masked-decoder",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "complex-masked-decoder",
+    "question": "Can one specified masked or overcomplete decoder improve the complete moment budget?",
+    "starting_points": [
+      "research/complex-decoder-field-extension-seed44/README.md",
+      "research/complex-frame-pair-decoders/README.md"
+    ],
+    "methods": [
+      "Synthesize a decoder with exact coefficients and fully priced helper endpoints.",
+      "Bound the best possible budget for a fixed support alphabet before synthesis."
+    ],
+    "acceptance_gate": "Change an assumption of the eight-term all-pairs bound and count all copied information, frames and restoration.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/complex-decoder-field-extension-seed44/verify.py"
+      ],
+      "expected": "PASS_COMPLEX_DECODER_FIELD_EXTENSION_S44",
+      "inspect": "Locate the excluded classes: masked identities, at least nine terms, and deeper punctures.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Choose one finite support alphabet and test exact decoding constraints before building a whole network.",
+    "bottleneck_link": "A cheaper fully realized decoder could increase deficit or lower recursive cost on the binding complex side.",
+    "allowed_variations": [
+      "Select a specific masked or overcomplete family with exact labels and supports."
+    ],
+    "scope_change_triggers": [
+      "Repeating the exact eight-term all-pairs search inside its proved scope."
+    ],
+    "overlap_terms": [
+      "masked decoder",
+      "overcomplete",
+      "eight-term"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Census the 52-row pairing packing on all 7168 admissible frame-pair P104 decoders, and extend the antipodal ninth-term copy floor 57 from the pinned PR717 hit to that family.",
+  "scope_change_reason": "The card asks for one overcomplete family with exact labels and supports, changing the eight-term hypothesis. The family is the antipodal split of one term. The earlier one-hit packing left open whether every admissible frame-pair P104 decoder has the same 52 distinct rows and hyperplane maximum 30.",
+  "bottleneck_link": "A cheaper fully realized decoder could raise the binding complex deficit. This census shows that the antipodal ninth-term shape still costs at least 57 on every frame-pair P104 decoder, so that shape cannot improve the moment.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the exhaustive packing census, the covering argument, one attainment fixture and failure controls. Do not start a free nine-term search or a masked identity.",
+  "outcome": "negative-result",
+  "evidence": "All 57344 terms of the 7168 frame-pair P104 decoders have packing key (52, 52, 52, 0, 7, 0, 30). Hyperplane maximum 30 is attained by 24 functionals. Singleton extensions attain copy cost 57. Marker PASS_P104_FRAME_PAIR_ROW_PACKING.",
+  "author": "Riquelme Soares",
+  "ai_assistance": "Substantial AI assistance was used for orientation, the census, the checker and the write-up. No coding-agent product is named.",
+  "open_questions": [
+    {
+      "question": "Can a nine-term all-pairs decoder on one of these hits beat cost 56 when the new column is not a scalar multiple of an existing column?",
+      "why_it_matters": "That is the remaining way a rank-1 residual might lower the decoder constant on this puncture.",
+      "first_step": "Keep the eight root-span columns, add one root-span column, and test left residuals of rank at most 1.",
+      "blocked_by": "No normal form yet makes that residual finite."
+    },
+    {
+      "question": "Does any exact cost-56 P104 decoder lie outside this frame-pair family and fail the 52-row packing?",
+      "why_it_matters": "The floor 57 is proved here only for the 7168 frame-pair solutions.",
+      "first_step": "Compare the supports of one exhibited non-frame-pair cost-56 decoder against the packing key checked here.",
+      "blocked_by": "This census enumerates only the frame-pair solutions."
+    }
+  ]
+}
