@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/complex-decoder-field-extension-seed44/verify.py",
+    "research/complex-frame-pair-decoders/README.md",
+    "research/complex-frame-pair-decoders/inputs/pr717/P104_HIT_flip_3a.txt",
+    "research/complex-frame-pair-decoders/verify.py"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 180,
+      "checks": "Rebuild E8, enumerate 7168 frame-pair P104 decoders, check the 52-row packing on all 57344 terms, match the pinned PR717 hit, attain cost 57 by singleton isolation, and reject five failure controls."
+    }
+  ]
+}
