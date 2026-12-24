@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    ".github/workflows/frontier1094.yml",
+    "README.md",
+    "certificates/selected-result.json",
+    "docs/ci-verification.md",
+    "docs/research/community-batch1099-integration.json",
+    "docs/research/community-batch1099-review.md",
+    "docs/research/current-status.md",
+    "research/community-frontier1094-audit/SELECTED-SOURCE.json"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Current CI section matches the selected #1094 record; historical #626 evidence remains; stale introduction and broken links are rejected."
+    }
+  ]
+}

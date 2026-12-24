@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "task_id": "scope-navigation",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "scope-navigation",
+    "question": "Can one misleading historical-current claim or missing research cross-reference be corrected?",
+    "starting_points": [
+      "docs/research/current-status.md",
+      "docs/research/pr-ledger.md",
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Trace one confusing path from onboarding to its authoritative source.",
+      "Index one tightly related family of obstructions with explicit excluded and open hypotheses."
+    ],
+    "acceptance_gate": "Produce evidence-backed navigation, preserve historical records and avoid a duplicate global survey.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Follow one link from the selected record to its review and compare a potentially stale historical claim.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Repair one confusing path or produce a scoped map of one related obstruction family.",
+    "bottleneck_link": "Clear navigation lowers entry cost for central research; a global survey without a concrete fix is not required.",
+    "allowed_variations": [
+      "One historical-current ambiguity or one bounded family index."
+    ],
+    "scope_change_triggers": [
+      "Rewriting frozen scientific packages just to change their historical wording."
+    ],
+    "overlap_terms": [
+      "current status",
+      "historical checkpoint",
+      "scope navigation"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Repair the README CI-layout route so docs/ci-verification.md names the selected #589+#1094 replay instead of calling the historical #543+#626 hosted run current.",
+  "scope_change_reason": "The card asks for one historical-current ambiguity. On this checkout the selected record is #1094, while the CI-layout page still opens by calling #626 current. Canonical PR 2214 already made the same repair on a later main; this frozen fork main never received that patch.",
+  "bottleneck_link": "Onboarding readers who follow the README CI-layout link currently treat a historical #626 Linux run as evidence for the selected #1094 construction. Correct navigation does not change kappa; it keeps later supplier work pointed at the selected replay.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the current CI section matches the selected record, the #626 Linux evidence remains historical, and the package controls reject the stale introduction. Do not run the selected cold replay for this documentation repair.",
+  "outcome": "completed",
+  "evidence": "PASS_SELECTED_CI_NAVIGATION_1094: current CI section links the selected record, review, source manifest, integration receipt and frontier1094 workflow, and quotes make frontier1094-verify. Historical #626 Linux run 38317651752 remains. Controls reject the original #626-current introduction, a stale replay command, a missing selected-record link, a wrong review link, and deletion of the historical Linux run.",
+  "author": "Riquelme Pereira",
+  "ai_assistance": "Substantial AI assistance drafted the navigation repair, verifier, controls and notes. No product brand is claimed. No independent human review.",
+  "open_questions": [
+    {
+      "question": "Do the remaining historical README sections that still say Selected record or Current result record and link certificates/selected-result.json need checkpoint-specific targets?",
+      "why_it_matters": "Those links now resolve to the live #1094 record even though the surrounding prose states older kappa values, including the paired-cube heading Current result record.",
+      "first_step": "For each remaining README selected-result.json link below the live #1094 opening, compare the stated kappa with any frozen certificate already cited in that section and replace only the live-record link.",
+      "blocked_by": "No certificates/checkpoints file stores the round-eight, recycled-bit or paired-cube decimals, so the replacement target has to be the section's own certificate or review rather than a selected-result alias."
+    },
+    {
+      "question": "Can a hosted-CI coverage claim for the selected #1094 workflow be bound to an exact tested head, inputs and logs on this checkout?",
+      "why_it_matters": "The integration receipt still records hosted Linux CI as pending at the review checkpoint. Navigation now says that dated status is not the latest hosted result.",
+      "first_step": "Inspect the frontier1094 workflow runs for this repository and record the exact head, inputs and logs, without treating a workflow file as a pass.",
+      "blocked_by": "This session did not reconcile hosted runs, and the local receipt still declines to claim a hosted pass."
+    }
+  ],
+  "discussion_writes": "Discussion writes are not in the configured tool list. No claim, finding or handoff was posted, and the write was not retried.",
+  "chooser_seed": "2717c1b19f0e944774c18bce5afe7add",
+  "scope_key": "b18e0e173a4430a9564b"
+}
