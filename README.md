@@ -186,7 +186,7 @@ uniform-recursion and fixed-tape hypotheses remain assumptions. Finite replay
 and written review do not formally verify the multiplication theorem.
 
 [Review and validation scope](docs/research/community-round8-review.md) ·
-[Selected record](certificates/selected-result.json) ·
+[Historical certificate](research/coordinated-frames-and-entrance-banks/certificate.json) ·
 [Construction argument](research/coordinated-frames-and-entrance-banks/PROOF.md) ·
 [Exact certificate](research/coordinated-frames-and-entrance-banks/certificate.json) ·
 [Integration checks](docs/research/community-round8-integration.json) ·
@@ -224,7 +224,7 @@ exponent improvement, not a measured runtime speedup. The retained analytic,
 uniform-recursion and fixed-tape hypotheses remain assumptions.
 
 [Review and validation scope](docs/research/community-round7-review.md) ·
-[Selected record](certificates/selected-result.json) ·
+[Historical certificate](research/recycled-bit-integration/certificate.json) ·
 [Construction argument](research/recycled-bit-integration/PROOF.md) ·
 [Exact certificate](research/recycled-bit-integration/certificate.json)
 
@@ -256,7 +256,7 @@ This is **9.03 times the preceding reviewed main saving**, approximately
 exponent saving, not a practical runtime speedup.
 
 **[Maintainer review and validation scope](docs/research/community-round6-review.md)** ·
-[Current result record](certificates/selected-result.json) ·
+[Historical certificate](certificates/paired-cube-network.json) ·
 [Proof source](notes/paired-cube-note.tex) ·
 [Exact certificate](certificates/paired-cube-network.json) ·
 [Incremental reproduction](docs/paired-cube.md)

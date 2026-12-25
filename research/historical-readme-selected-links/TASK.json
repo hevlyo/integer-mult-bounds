@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "task_id": "scope-navigation",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "scope-navigation",
+    "question": "Can one misleading historical-current claim or missing research cross-reference be corrected?",
+    "starting_points": [
+      "docs/research/current-status.md",
+      "docs/research/pr-ledger.md",
+      "certificates/selected-result.json"
+    ],
+    "methods": [
+      "Trace one confusing path from onboarding to its authoritative source.",
+      "Index one tightly related family of obstructions with explicit excluded and open hypotheses."
+    ],
+    "acceptance_gate": "Produce evidence-backed navigation, preserve historical records and avoid a duplicate global survey.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Follow one link from the selected record to its review and compare a potentially stale historical claim.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Repair one confusing path or produce a scoped map of one related obstruction family.",
+    "bottleneck_link": "Clear navigation lowers entry cost for central research; a global survey without a concrete fix is not required.",
+    "allowed_variations": [
+      "One historical-current ambiguity or one bounded family index."
+    ],
+    "scope_change_triggers": [
+      "Rewriting frozen scientific packages just to change their historical wording."
+    ],
+    "overlap_terms": [
+      "current status",
+      "historical checkpoint",
+      "scope navigation"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Retarget the three historical README sections that still link certificates/selected-result.json, including the paired-cube heading Current result record, to the frozen certificates whose kappa equals the stated historical value.",
+  "scope_change_reason": "The card asks for one historical-current ambiguity. On this checkout the live selected record is #1094, while three historical README sections still call that file their selected or current record. No certificates/checkpoints file stores those three decimals, so the replacement target is each section's own certificate.",
+  "bottleneck_link": "Onboarding readers who follow a historical README record link currently open the live #1094 selected record even though the surrounding prose states an older kappa. Correct navigation does not change kappa; it keeps later supplier work pointed at the selected record only from the live opening.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the three historical README record links name frozen certificates whose kappa matches the stated fraction, the live opening still links the selected record, and the package controls reject the original links. Do not run the selected cold replay for this documentation repair.",
+  "outcome": "completed",
+  "evidence": "PASS_HISTORICAL_README_SELECTED_LINKS: the live opening still links certificates/selected-result.json and quotes the #1094 kappa. The round-eight, recycled-bit and paired-cube sections link their frozen certificates, whose top-level kappa equals the stated fractions. Controls reject the original README, a restored paired-cube Current result record link, a round-eight link retargeted to the live selected record, a missing live selected-record link, a mutated paired-cube certificate kappa, and a replaced recycled-bit certificate kappa.",
+  "author": "Riquelme Pereira",
+  "ai_assistance": "Substantial AI assistance drafted the navigation repair, verifier, controls and notes. No product brand is claimed. No independent human review.",
+  "open_questions": [
+    {
+      "question": "Do the coordinated-frames and paired-cube blocks in docs/research/current-status.md still need the same frozen-certificate retarget?",
+      "why_it_matters": "Those status-page blocks still link the live selected record while stating kappa 0.000661885549259598 and 0.0004609169.",
+      "first_step": "Compare each remaining current-status.md selected-result.json link with the frozen certificate already used by the matching README section, and replace only the live-record link.",
+      "blocked_by": "This session repaired the README family only. Open fork drafts already edit later current-status.md headings and checkpoint links."
+    },
+    {
+      "question": "Should later historical README sections that never linked selected-result.json also name a frozen record?",
+      "why_it_matters": "The three-stage, partial-gauge and stopped-product sections cite exact certificates without a selected-record alias. They are already less misleading than the three repaired links.",
+      "first_step": "Inspect those later sections only if a reader path still treats a live selected record as the historical source.",
+      "blocked_by": "This repair was limited to README links that currently resolve to the live #1094 record."
+    }
+  ],
+  "discussion_writes": "Discussion writes are not in the configured tool list. No claim, finding or handoff was posted, and the write was not retried.",
+  "chooser_seed": "a5ee5d088ee22e851e84855c5b5be47e",
+  "scope_key": "fff26335d457e528d9c4"
+}
