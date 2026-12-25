@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "README.md",
+    "certificates/paired-cube-network.json",
+    "certificates/selected-result.json",
+    "research/coordinated-frames-and-entrance-banks/certificate.json",
+    "research/recycled-bit-integration/certificate.json"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Live README opening still links the selected record; three historical sections link frozen certificates whose kappa matches the stated fraction; stale selected-result links and mutated kappa values are rejected."
+    }
+  ]
+}
