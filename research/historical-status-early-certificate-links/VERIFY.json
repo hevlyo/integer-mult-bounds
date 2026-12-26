@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "certificates/paired-cube-network.json",
+    "certificates/selected-result.json",
+    "docs/research/current-status.md",
+    "research/coordinated-frames-and-entrance-banks/certificate.json"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Live opening keeps the selected-record link. The coordinated-frames and paired-cube blocks link frozen certificates whose top-level kappa equals the stated fraction. Controls reject the original page, restored stale links, a live-record retarget, a missing live link, and mutated certificate kappas."
+    }
+  ]
+}

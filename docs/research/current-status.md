@@ -174,7 +174,7 @@ eumemic's #168. It is approximately 2^-10.56113: 43.60% above the preceding
 published checkpoint and 40.18% above the recycled-bit review checkpoint.
 
 See the [round-eight review](community-round8-review.md),
-[selected record](../../certificates/selected-result.json),
+[historical certificate](../../research/coordinated-frames-and-entrance-banks/certificate.json),
 [construction](../../research/coordinated-frames-and-entrance-banks/PROOF.md),
 [bank scheduling supplement](../../research/community-round8-audit/BANK-SCHEDULE.md),
 and [integration validation](community-round8-integration.json).
@@ -212,7 +212,7 @@ completed-core sharing, eumemic's #117 producer, Zhihao Chen's #97 physical
 ledger and Swapnil Jain's underlying frozen word. See the
 [review and attribution](community-round6-review.md),
 [validation receipt](community-round6-validation.json),
-[selected result record](../../certificates/selected-result.json), and
+[historical certificate](../../certificates/paired-cube-network.json), and
 [reproduction guide](../paired-cube.md).
 
 The retained upstream analytic, semantic and fixed-tape interfaces remain
