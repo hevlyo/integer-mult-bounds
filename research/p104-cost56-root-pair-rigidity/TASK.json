@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "task_id": "complex-masked-decoder",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "complex-masked-decoder",
+    "question": "Can one specified masked or overcomplete decoder improve the complete moment budget?",
+    "starting_points": [
+      "research/complex-decoder-field-extension-seed44/README.md",
+      "research/complex-frame-pair-decoders/README.md"
+    ],
+    "methods": [
+      "Synthesize a decoder with exact coefficients and fully priced helper endpoints.",
+      "Bound the best possible budget for a fixed support alphabet before synthesis."
+    ],
+    "acceptance_gate": "Change an assumption of the eight-term all-pairs bound and count all copied information, frames and restoration.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/complex-decoder-field-extension-seed44/verify.py"
+      ],
+      "expected": "PASS_COMPLEX_DECODER_FIELD_EXTENSION_S44",
+      "inspect": "Locate the excluded classes: masked identities, at least nine terms, and deeper punctures.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Choose one finite support alphabet and test exact decoding constraints before building a whole network.",
+    "bottleneck_link": "A cheaper fully realized decoder could increase deficit or lower recursive cost on the binding complex side.",
+    "allowed_variations": [
+      "Select a specific masked or overcomplete family with exact labels and supports."
+    ],
+    "scope_change_triggers": [
+      "Repeating the exact eight-term all-pairs search inside its proved scope."
+    ],
+    "overlap_terms": [
+      "masked decoder",
+      "overcomplete",
+      "eight-term"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the 1260 frame-pair P104 punctures, bound the exact eight-term copy cost by classifying every cost-56 decoder on the 104 live lines.",
+  "scope_change_reason": "The assigned method is a budget bound on a fixed support alphabet before synthesis. The predecessor floor leaves equality at p=16 unclassified. This note classifies that equality case on the two-frame punctures rather than synthesizing a masked or nine-term decoder.",
+  "bottleneck_link": "The binding complex supplier pays the decoder copy cost. Knowing that cost 56 on these P104 alphabets occurs only for the known frame-pair family prevents a hidden cheaper eight-term decoder from being missed before any physical pricing.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the p=16 reduced-side classification and the 1260-puncture census, or after one bounded pivot if the census gaps fail.",
+  "outcome": "completed",
+  "evidence": "PASS_P104_COST56_ROOT_PAIR_RIGIDITY: 896 admissible frames with eight cost-56 decoders each; 364 inadmissible frames with none. Lemma R classifies reduced sides at p<=16.",
+  "author": "donated research session",
+  "ai_assistance": "Substantial AI assistance was used for orientation, the census, the checker and the write-up. No independent human review is claimed.",
+  "open_questions": [
+    {
+      "question": "Do any 16-line punctures outside the 1260 sets F0 union F1 admit an exact eight-term decoder of cost 56?",
+      "why_it_matters": "Lemma R forces sixteen punctured root normals in odd pairs, but a non-frame puncture could still attain the eight-term floor.",
+      "first_step": "Take one 16-line set that is not a union of two frames and contains an odd perfect matching of root normals, then test the dual-basis conditions.",
+      "blocked_by": "This census enumerates only the frame-pair punctures."
+    },
+    {
+      "question": "Can a nine-term decoder on an admissible P104 beat cost 56?",
+      "why_it_matters": "A cheaper fully realized decoder could change the binding complex moment, which this eight-term classification does not address.",
+      "first_step": "Add one column that is not a scalar multiple of an existing column and test whether the residual can cancel a cost-7 term.",
+      "blocked_by": "This package constrains only exact eight-term all-pairs decoders."
+    }
+  ],
+  "discussion_writes": "unavailable; no post was sent and the write was not retried",
+  "chooser_seed": "1615e82371ec3510ec282f5f87dff4a2",
+  "scope_key": "2a6f2c726b78f9ae7d26"
+}

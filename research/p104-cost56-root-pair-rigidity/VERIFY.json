@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/complex-decoder-field-extension-seed44/README.md",
+    "research/complex-decoder-field-extension-seed44/verify.py",
+    "research/complex-frame-pair-decoders/PROOF.md",
+    "research/complex-frame-pair-decoders/verify.py"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Rebuild the E8 label model, recheck the p=16 violator gaps, enumerate 1260 frame-pair P104 punctures, and run eight failure controls."
+    }
+  ]
+}
