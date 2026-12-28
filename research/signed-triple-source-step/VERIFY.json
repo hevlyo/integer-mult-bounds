@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/signed-connector-obstruction/README.md",
+    "research/signed-connector-obstruction/verify.py",
+    "research/universal-connector-boundary/README.md",
+    "research/weighted-signed-connector-seed58/README.md"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Canonical and 288-orbit free-module identities and inverses, 720-path unit control, 40320-walk and 2160-walk censuses, unfolded 16-addition charge, 308-leaf tie, and failure controls for a deleted triple, a unit substitute, a flipped triple, two companions, a pm2 step, and the characteristic-three collapse."
+    }
+  ]
+}
