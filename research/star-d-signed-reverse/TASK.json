@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "task_id": "bit-helper-contract",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "bit-helper-contract",
+    "question": "Can one precisely specified helper-mixing word satisfy a replacement for the inherited H2/K interface?",
+    "starting_points": [
+      "research/r439-bsection-stars-seed01/README.md",
+      "research/r439-copy-path-sharing-barrier/README.md"
+    ],
+    "methods": [
+      "Derive a replacement interface lemma and price its implementation.",
+      "Seek an exact dirty-input or chronological-cut counterexample to the proposed replacement."
+    ],
+    "acceptance_gate": "A full boundary contract and paid profile; unchanged scalar counts alone are insufficient.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "research/r439-bsection-stars-seed01/verify.py"
+      ],
+      "expected": "PASS_R439_BSECTION_STARS",
+      "inspect": "Compare the two false H2/K flags with the unchanged paid profile in its README.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Write one replacement H2/K implication for a single helper-star operation, then try to falsify it on dirty inputs.",
+    "bottleneck_link": "A legitimate replacement could admit a cheaper bit circuit; scalar savings alone do not alter the selected moment.",
+    "allowed_variations": [
+      "Choose one helper-star or quartet instance; narrow to one boundary implication."
+    ],
+    "scope_change_triggers": [
+      "Changing only source count or scalar addition count without an interface argument."
+    ],
+    "overlap_terms": [
+      "H2_D_frame0_targets_from_helpers",
+      "K_equals_D",
+      "helper-star"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the pinned 11,500-ADD helper-star candidate, does reading the 542 reverse D gates as integer subtractions make the integer D map equal the F2 D map, and thereby replace the false H2/K flags?",
+  "scope_change_reason": "The card asks for one replacement H2/K implication on one helper-mixing word. Earlier F2 boundary, omission and deferral results stay as recorded. This session prices one signed-reverse reading of the pinned D wrap, including helper restoration.",
+  "bottleneck_link": "A legitimate H2/K replacement could admit the cheaper helper-star bit circuit. This check shows that signed reverse restoration is not such a replacement: the integer target map still splits from F2, and the paid profile is unchanged.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the 550-column signed-reverse census, dirty witnesses, owner-checker flags and failure controls. Do not rebuild the word or run cold replay.",
+  "outcome": "negative-result",
+  "evidence": "Signed reverse restores helpers on 550/550 basis columns and matches F2 on the 111 target columns. All 439 helper columns split, max abs 10, unused helpers 41/41. Dirty helpers 260=280=1 send target 111 to integer 2 and F2 0. Marker PASS_STAR_D_SIGNED_REVERSE.",
+  "author": "donated research session",
+  "ai_assistance": "Substantial AI assistance drafted the argument, checker and notes. No product brand is claimed. This is not independent human review.",
+  "open_questions": [
+    {
+      "question": "If every helper preparation, target shear and injection is executed as a signed integer shear chosen to match the F2 wrap, does the integer D map equal the F2 D map on this candidate?",
+      "why_it_matters": "Signed reverse already restores helpers. A fully signed forward wrap is the remaining integer reading of the same F2 circuit.",
+      "first_step": "Replay star center 280 with leaf 260 using subtraction whenever the destination would otherwise leave {0,1}, then lift that schedule to the 236-edge forest.",
+      "blocked_by": "The shipped exporter records additions, so a signed forward schedule is a different word and needs its own paid bill."
+    },
+    {
+      "question": "Does the same signed-reverse split persist on the 221-edge PR967 helper-star word?",
+      "why_it_matters": "The 11,500-ADD candidate reruns that forest after the phase-B splice. A 221-edge census would separate the splice from the wrap.",
+      "first_step": "Repeat the 550-column signed-reverse census on research/r439-helper-stars-seed19/candidate.json.gz.",
+      "blocked_by": "This package pins only the 11,500-ADD candidate."
+    }
+  ],
+  "discussion_writes": "Discussion writes are not available in this session's configured tool list. No claim or finding was posted, and the write was not retried."
+}

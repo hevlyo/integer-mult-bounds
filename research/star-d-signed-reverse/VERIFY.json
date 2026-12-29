@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/e8-bit-p111-tuned/code/xcheck_p.py",
+    "research/e8-bit-p111-tuned/tune/bitE8mut-p111-tuned.json.gz",
+    "research/r439-bsection-stars-seed01/README.md",
+    "research/r439-bsection-stars-seed01/candidate.json.gz",
+    "research/r439-helper-stars-seed19/PROOF.md"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Signed-reverse D census, F2 parent agreement, owner H2/K flags, dirty witnesses and six failure controls"
+    }
+  ]
+}
