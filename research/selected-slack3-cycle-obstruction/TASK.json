@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "task_id": "selected-packing",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "selected-packing",
+    "question": "Is there a genuinely unsearched, explicitly bounded improvement to the selected packing?",
+    "starting_points": [
+      "certificates/selected-result.json",
+      "research/heterogeneous-owner-assembly/README.md"
+    ],
+    "methods": [
+      "Search a named unclaimed canonical candidate domain with a reproducible partition.",
+      "Prove a stronger scoped relaxation or exact optimum for one named residual subproblem."
+    ],
+    "acceptance_gate": "Check live PR overlap first, price both suppliers and distinguish a search best from an optimum.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Locate the selected packing source in the review and check live PRs for the same residual problem.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Define an unclaimed canonical domain and a favorable bound before starting a new search.",
+    "bottleneck_link": "An actual paid-profile gain can improve the frontier up to the other supplier cap.",
+    "allowed_variations": [
+      "One bounded residual packing instance or exact relaxation."
+    ],
+    "scope_change_triggers": [
+      "Rerunning an existing search with only a different seed as a separate mathematical contribution."
+    ],
+    "overlap_terms": [
+      "T16",
+      "owner exchange",
+      "packing"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "On the selected PR1094 owner map, do any directed three-bin cycles that touch a slack-3 bin, avoid every slack-7 bin, and strictly majorize the slack triple land inside the committed source-event windows?",
+  "scope_change_reason": "The card allows one bounded residual packing instance. Two-role swaps, same-call three-role cycles, the rank-8 slack-7 slice, and the later slack-7-touching census already cover adjacent domains. This session takes the complementary slack-3 residual on the same selected map.",
+  "bottleneck_link": "The complex supplier binds. A legal idle-rank improvement on the selected T16 map could raise kappa up to the bit cap. This census asks whether one remaining three-bin cycle class can supply that idle-histogram gain.",
+  "budget_minutes": 60,
+  "stop_rule": "Stop after the complete slack-3-touching, slack-7-avoiding, uniformly improving three-bin census and its window controls. Do not search later improved maps or claim a packing optimum.",
+  "outcome": "negative-result",
+  "evidence": "Seven uniformly improving class patterns, 11,431,394 capacity-feasible directed cycles, 0 window-legal landings. The unique (1,7) role has time 71, while every occupied slack-3 window ends at or before time 15. The 754 slack-3 roles occupy 377 bins. Marker PASS_SELECTED_SLACK3_CYCLE_OBSTRUCTION.",
+  "author": "Research session for hevlyo/integer-mult-bounds",
+  "ai_assistance": "Substantial AI assistance was used for overlap review, census design, exact checks, implementation and write-up. No product name is claimed as an author.",
+  "open_questions": [
+    {
+      "question": "Does any directed three-bin cycle that uses only slack-0 and slack-1 bins strictly improve the selected idle histogram and land inside the committed source-event windows?",
+      "why_it_matters": "After the slack-7 and slack-3 anchors, the remaining occupied-bin three-cycles on this map are the slack-{0,1} class. A legal improving cycle would be a packing witness on the binding complex side.",
+      "first_step": "Classify the slack-{0,1} class patterns by majorization, then join the uniformly improving patterns to the PLAN window lists, starting from the smallest class products.",
+      "blocked_by": "The slack-0 classes are large, so a naive triple loop is expensive. Three-component transitions that are not majorization-ordered also need a separate moment-sign test."
+    }
+  ],
+  "assignment": {
+    "seed": "238d1b1d7fcb6bd62bf8214d5cd2cf67",
+    "track": "incumbent-optimization",
+    "scope_key": "2eb6f6918b10e182033b"
+  },
+  "discussion_writes": "No Discussion write tool is configured for this session, and previous writes to the canonical board were forbidden. No claim was posted."
+}
