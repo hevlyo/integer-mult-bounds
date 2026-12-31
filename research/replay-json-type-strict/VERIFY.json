@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/complex741-parallel-replay/compare_replays.py",
+    "tests/test_complex741_parallel.py"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 120,
+      "checks": "Pin the predecessor comparator, reproduce six JSON type-coercion acceptances, reject those cases with the type-strict successor, and retain identical-JSON, timing-only, gzip-payload, kappa-string and changed-payload controls."
+    }
+  ]
+}

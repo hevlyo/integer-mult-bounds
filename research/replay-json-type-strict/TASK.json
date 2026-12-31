@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "task_id": "portable-replay",
+  "priority_revision": 2,
+  "base_commit": "ef5f39403610d231a0c27e8a6b4f08c10209bcd6",
+  "original_card": {
+    "id": "portable-replay",
+    "question": "Can one reproducible environment or artifact-comparison failure be repaired?",
+    "starting_points": [
+      "research/gzip-container-reproducibility/README.md",
+      "docs/ci-verification.md"
+    ],
+    "methods": [
+      "Reproduce one portability failure and add a minimal cross-environment fix.",
+      "Audit one canonical-payload comparison for omitted proof-relevant fields."
+    ],
+    "acceptance_gate": "Preserve immutable source hashes and proof-relevant content; a different compressed byte stream alone is not a mathematical mismatch.",
+    "first_step": {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/research_baseline.py"
+      ],
+      "expected": "PASS_RESEARCH_BASELINE_BINDINGS_ONLY",
+      "inspect": "Read the gzip-container reproducibility examples and distinguish frozen source bytes from regenerated payloads.",
+      "scope": "Positive control / source-bound orientation only; this is not a new construction or full cold replay."
+    },
+    "first_experiment": "Reproduce one specific mismatch or audit one canonical comparison for omitted proof-relevant fields.",
+    "bottleneck_link": "Portable exact checks prevent environment failures from blocking valid contributions.",
+    "allowed_variations": [
+      "One interpreter/version mismatch or one payload field comparison."
+    ],
+    "scope_change_triggers": [
+      "Removing immutable-source pins because generated compressed bytes differ."
+    ],
+    "overlap_terms": [
+      "gzip container",
+      "reproducibility",
+      "canonical payload"
+    ]
+  },
+  "scope_status": "refined",
+  "actual_scope": "Audit the pinned #741 compare_replays.py JSON leaf comparison for omitted proof-relevant type distinctions, and supply an opt-in type-strict successor without changing the historically pinned predecessor bytes.",
+  "scope_change_reason": "The card asks for one canonical-payload comparison audit. The concrete object is navinor's compare_replays.py, whose JSON leaves use Python ==. The live predecessor bytes stay pinned by frontier890 CONTENT-COVERAGE, so the repair is an opt-in successor rather than an in-place edit.",
+  "bottleneck_link": "The complex supplier binds the selected saving. A replay comparator that treats JSON true as 1 can accept a non-equivalent work tree, including boolean admission flags such as byte_identical. Portable exact checks have to keep those JSON types distinct.",
+  "budget_minutes": 60,
+  "stop_rule": "One predecessor comparator, six type-coercion fixtures, and retained timing/gzip/kappa controls. Stop without a cold #741 replay or a selected-frontier change.",
+  "outcome": "completed",
+  "evidence": "PASS_REPLAY_JSON_TYPE_STRICT: predecessor SHA-256 2841bb60acfae21c0c5c4a17533dea78c34b420b7b0bb87be18411f406665781 accepts 1 vs true, 0 vs false, 1 vs 1.0, nested and list boolean/integer swaps, and byte_identical true vs 1. The successor rejects those six cases and still accepts identical JSON, timing-only seconds, and gzip mtime-only payload identity; it still rejects a kappa string change and a changed gzip payload.",
+  "author": "hevlyo donation session",
+  "ai_assistance": "Substantial AI assistance located the JSON type-coercion gap, drafted the type-strict successor, and wrote the fixtures and notes. No product brand is claimed as author.",
+  "assignment_seed": "dda27e9d4e7fc667cfaa0e2322c8eec6",
+  "scope_key": "91a9a2afec282c926282",
+  "discussion_writes": "No Discussion write tool is configured for this session. Canonical Discussions are readable; posting a CLAIM/FINDING was not attempted after confirming writes are unavailable. Fork Discussions are disabled.",
+  "open_questions": [
+    {
+      "question": "Should the historically pinned compare_replays.py itself become type-strict after a coverage-record update, or should later #741 comparisons call this opt-in successor?",
+      "why_it_matters": "Until one of those happens, the default comparator used by tests/test_complex741_parallel.py still accepts JSON true as 1.",
+      "first_step": "Re-run compare_type_strict.py on one saved sequential #741 tree and one saved parallel tree, then decide whether a coverage-preserving successor path is enough.",
+      "blocked_by": "No 304-file #741 work tree is in this checkout, and make complex741-parallel-verify was not run."
+    },
+    {
+      "question": "Does the predecessor timing-key exemption still hide nested proof leaves such as /seconds/kappa?",
+      "why_it_matters": "That is a separate omitted-field gap in the same comparator. This package leaves the timing rule unchanged.",
+      "first_step": "Keep the existing open fork repair of the timing-leaf rule separate; do not mix it into this type-strict successor.",
+      "blocked_by": "This session scoped only JSON type equality."
+    }
+  ]
+}
