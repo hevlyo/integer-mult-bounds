@@ -64,8 +64,11 @@ and a later search for this word's phase census. The nearest predecessor is
 the #6030 MOVE census. No local package already binds `i^{p f}` to the
 selected #7000 catalogue. No match is not a novelty certificate.
 
-Discussion writes were not available in this session's configured tools, so
-no claim or finding was posted.
+One Discussion write to #1166 returned an unknown/failed outcome and was not
+retried. Inspection of the latest #1166 comments showed no new post. The
+canonical pull request could not be opened (`createPullRequest`: Resource
+not accessible by integration). The branch is left on the fork
+`hevlyo/integer-mult-bounds`.
 
 ## Reproduce
 

@@ -71,7 +71,7 @@
   "outcome": "partial",
   "evidence": "verify.py census of 2971 MOVE pairs, 6310 MOVE events, 86 helper-only maps, 3057 catalogue maps and 104+104 main adapters; Lemmas A-C in PROOF.md.",
   "author": "hevlyo session",
-  "ai_assistance": "Substantial AI assistance. No product brand is named.",
+  "ai_assistance": "Substantial AI assistance. No product brand is named. Discussion write and canonical pull request were forbidden or failed and were not retried.",
   "open_questions": [
     {
       "question": "Does the selected #7000 primary store these width-1 residues, or a joint phase already multiplied by f?",
