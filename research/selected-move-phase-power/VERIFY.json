@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "status": "ready",
+  "python": "3.12",
+  "requirements": [],
+  "inputs": [
+    "research/shared-wire-split-composition/data/final.json.gz",
+    "research/shared-wire-split-composition/frozen/clifford_exact.py",
+    "research/shared-wire-split-composition/frozen/native_verify.py"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "{python}",
+        "-B",
+        "{package}/verify.py"
+      ],
+      "timeout_seconds": 400,
+      "checks": "SHA256 of the selected #7000 word, compiler and interpreter; chart walk of all 6310 MOVE events with recorded frames, ownership flags, public span growth, nested owned transport and 23 owned rises; rejection of a wrong source frame and of a collapsed destination; lower_child phase census of 2971 MOVE pairs (1094/1015/266/596), 6310 MOVE events (2426/2319/466/1099), 86 helper-only maps (18/36/14/18) and the 3057-map catalogue (1112/1051/280/614); 104 main input adapters of phase 0 and 104 main output adapters of phase 3; one state-rotation control per observed residue and an off-by-one failure; width-2 witness that p*2 ≡ p (mod 4) exactly for p=0."
+    }
+  ]
+}
